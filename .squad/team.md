@@ -17,6 +17,7 @@
 | platform | PWA / Platform Engineer | `.squad/agents/platform/charter.md` | ✅ Active |
 | content  | Content Curator         | `.squad/agents/content/charter.md`  | ✅ Active |
 | qa       | Tester / QA             | `.squad/agents/qa/charter.md`       | ✅ Active |
+| fact-checker | Fact Checker / Verification | `.squad/agents/fact-checker/charter.md` | ✅ Active |
 
 ## Project Context
 

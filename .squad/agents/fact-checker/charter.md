@@ -78,8 +78,14 @@ Every verified item gets one of:
 
 ## Project Context
 
-**Project:** {project_name}
-{project_description}
+**Project:** Islamic Reminders — an offline-first iPhone PWA for everyday Sunnah duas and etiquette.
+
+## Religious-Content Verification
+
+- Read [AGENTS.md](../../../AGENTS.md) and follow its religious-content rules.
+- Use the [Sunnah reminders research draft](../../../docs/sunni-reminders-research.md) to locate the source and caveats for each reminder; it is not publication approval.
+- Verify each hadith claim against its cited Sunnah.com report, including collection, number, Arabic wording and grading. Check that the reminder's transliteration and attributed source match the research; do not normalize or repair differences yourself.
+- Record each verdict with concise evidence in the [Fact Checker audit trail](../../fact-checker/audit-trail.md). Mark ambiguity or inability to verify as Unverified or Needs Investigation; flag unresolved religious questions for human review.
 
 ## Learnings
 
