@@ -1,0 +1,15 @@
+{
+  "assignment_cast_snapshots": {
+    "islamic-reminders-initial-team": {
+      "created_at": "2026-12-23T20:18:27.289Z",
+      "agents": ["lead", "frontend", "platform", "content", "qa"],
+      "universe": "descriptive"
+    }
+  },
+  "universe_usage_history": [
+    {
+      "universe": "descriptive",
+      "used_at": "2026-12-23T20:18:27.289Z"
+    }
+  ]
+}
