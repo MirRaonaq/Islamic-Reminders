@@ -1,0 +1,36 @@
+@import "tailwindcss" source("./");
+
+@theme inline {
+  --color-canvas: var(--app-canvas);
+  --color-ink: var(--app-ink);
+  --color-secondary: var(--app-secondary);
+  --color-accent: var(--app-accent);
+}
+
+:root {
+  color-scheme: light dark;
+  --app-canvas: #f7f3eb;
+  --app-ink: #292520;
+  --app-secondary: #595147;
+  --app-accent: #475b48;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --app-canvas: #211e1a;
+    --app-ink: #f3ece0;
+    --app-secondary: #c4b8aa;
+    --app-accent: #b0c1a8;
+  }
+}
+
+body {
+  @apply bg-canvas text-ink;
+}
+
+@utility safe-area {
+  padding-top: calc(3rem + env(safe-area-inset-top, 0px));
+  padding-right: calc(1.25rem + env(safe-area-inset-right, 0px));
+  padding-bottom: calc(2rem + env(safe-area-inset-bottom, 0px));
+  padding-left: calc(1.25rem + env(safe-area-inset-left, 0px));
+}
