@@ -1,10 +1,19 @@
 @import "tailwindcss" source("./");
 
+@font-face {
+  font-family: "Amiri";
+  src: url("/fonts/amiri-arabic-regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
 @theme inline {
   --color-canvas: var(--app-canvas);
   --color-ink: var(--app-ink);
   --color-secondary: var(--app-secondary);
   --color-accent: var(--app-accent);
+  --font-arabic: "Amiri", "Geeza Pro", serif;
 }
 
 :root {
@@ -26,6 +35,18 @@
 
 body {
   @apply bg-canvas text-ink;
+}
+
+@layer base {
+  :lang(ar) {
+    @apply font-arabic;
+  }
+}
+
+@media (display-mode: standalone) {
+  body {
+    min-height: 100dvh;
+  }
 }
 
 @utility safe-area {
