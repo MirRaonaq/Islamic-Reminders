@@ -1,0 +1,37 @@
+[
+  {
+    "id": "distress-time",
+    "categoryId": "distress",
+    "title": "At a time of distress",
+    "arabic": "لَا إِلَهَ إِلَّا اللَّهُ الْعَظِيمُ الْحَلِيمُ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ الْعَرْشِ الْعَظِيمِ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ السَّمَوَاتِ، وَرَبُّ الْأَرْضِ، وَرَبُّ الْعَرْشِ الْكَرِيمِ",
+    "transliteration": "Lā ilāha illā Allāhu al-'azīmu al-halīm, lā ilāha illā Allāhu rabbu al-'arshi al-'azīm, lā ilāha illā Allāhu rabbu as-samāwāti wa rabbu al-ardi wa rabbu al-'arshi al-karīm.",
+    "translation": "None has the right to be worshipped except Allah, the Magnificent, the Forbearing; none except Allah, Lord of the mighty Throne; none except Allah, Lord of the heavens, Lord of the earth, and Lord of the noble Throne.",
+    "etiquette": ["Say in distress."],
+    "sources": [
+      {
+        "collection": "Sahih al-Bukhari",
+        "reference": "6346",
+        "url": "https://sunnah.com/bukhari:6346"
+      }
+    ],
+    "order": 1
+  },
+  {
+    "id": "distress-worry-grief",
+    "categoryId": "distress",
+    "title": "Seeking refuge from worry and grief",
+    "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْبُخْلِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ",
+    "transliteration": "Allāhumma innī a'ūdhu bika mina al-hammi wal-hazan, wal-'ajzi wal-kasal, wal-jubni wal-bukhl, wa dala'i ad-dayn, wa ghalabati ar-rijāl.",
+    "translation": "O Allah, I seek Your protection from worry and grief, inability and laziness, cowardice and miserliness, the burden of debt, and being overpowered by people.",
+    "etiquette": ["Supplicate with the reported wording."],
+    "sources": [
+      {
+        "collection": "Sahih al-Bukhari",
+        "reference": "6369",
+        "url": "https://sunnah.com/bukhari:6369"
+      }
+    ],
+    "notes": "A similar story explicitly assigning morning and evening is graded da'if by al-Albani (Abi Dawud 1555). The weakness of that particular story does not negate the independently authenticated Bukhari wording.",
+    "order": 2
+  }
+]

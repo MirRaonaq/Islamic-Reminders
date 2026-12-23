@@ -1,0 +1,22 @@
+[
+  {
+    "id": "sneezing-exchange",
+    "categoryId": "sneezing",
+    "title": "The exchange after a sneeze",
+    "arabic": "الْحَمْدُ لِلَّهِ؛ يَرْحَمُكَ اللَّهُ؛ يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ",
+    "transliteration": "Al-hamdu lillāh; yarhamuka Allāh; yahdīkumu Allāhu wa yuslihu bālakum.",
+    "translation": "“Praise belongs to Allah.” “May Allah have mercy on you.” “May Allah guide you and set your affairs right.”",
+    "etiquette": [
+      "The companion responds after the sneezer praises Allah; the sneezer then answers."
+    ],
+    "sources": [
+      {
+        "collection": "Sahih al-Bukhari",
+        "reference": "6224",
+        "url": "https://sunnah.com/bukhari:6224"
+      }
+    ],
+    "notes": "The sneezer says the first phrase, the companion the second, and the sneezer the third. The second response uses the masculine singular form; gender and plural variants are pending scholar review.",
+    "order": 1
+  }
+]

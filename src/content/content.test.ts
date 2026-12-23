@@ -57,6 +57,43 @@ test("canonical category and reminder files form a complete, unique catalog", ()
   }
 });
 
+test("category orders are unique and contiguous from 1", () => {
+  const categories = readContent(
+    new URL("categories.json", contentDir),
+    categoriesSchema,
+  );
+  const orders = categories.map(({ order }) => order).sort((a, b) => a - b);
+  expect(orders, "category orders").toEqual(
+    categories.map((_, index) => index + 1),
+  );
+});
+
+test("categories cover spec §4 in its order", () => {
+  const categories = readContent(
+    new URL("categories.json", contentDir),
+    categoriesSchema,
+  );
+  const ordered = [...categories]
+    .sort((a, b) => a.order - b.order)
+    .map(({ id, order }) => ({ id, order }));
+  expect(ordered).toEqual(
+    [
+      "waking-up",
+      "bathroom",
+      "wudu",
+      "getting-dressed",
+      "leaving-home",
+      "entering-home",
+      "masjid",
+      "eating-drinking",
+      "sleeping",
+      "traveling",
+      "sneezing",
+      "distress",
+    ].map((id, index) => ({ id, order: index + 1 })),
+  );
+});
+
 test.each([
   {
     description: "a malformed source URL",

@@ -1,0 +1,81 @@
+[
+  {
+    "id": "eating-drinking-before",
+    "categoryId": "eating-drinking",
+    "title": "Before eating",
+    "phase": "before",
+    "arabic": "بِسْمِ اللَّهِ",
+    "transliteration": "Bismillāh.",
+    "translation": "In the name of Allah.",
+    "etiquette": [
+      "Mention Allah’s name, eat with the right hand, and eat from what is nearest you in a shared dish, when able."
+    ],
+    "sources": [
+      {
+        "collection": "Sahih al-Bukhari",
+        "reference": "5376",
+        "url": "https://sunnah.com/bukhari:5376"
+      }
+    ],
+    "notes": "The report instructs mentioning Allah’s name; “Bismillāh” fulfills that instruction. For drinking, avoid breathing into the vessel (Sahih al-Bukhari 153). Sitting to drink is preferred by many scholars; this is read alongside authentic reports of drinking while standing (Sahih Muslim 2024a), so not all standing is labeled forbidden.",
+    "order": 1
+  },
+  {
+    "id": "eating-drinking-forgot",
+    "categoryId": "eating-drinking",
+    "title": "If you forgot at the beginning",
+    "phase": "during",
+    "arabic": "بِسْمِ اللَّهِ أَوَّلَهُ وَآخِرَهُ",
+    "transliteration": "Bismillāhi awwalahu wa ākhirah.",
+    "translation": "In Allah’s name, at its beginning and its end.",
+    "etiquette": ["Say when you remember during the meal."],
+    "sources": [
+      {
+        "collection": "Sunan Abi Dawud",
+        "reference": "3767",
+        "url": "https://sunnah.com/abudawud:3767",
+        "grade": "Sahih—al-Albani"
+      }
+    ],
+    "order": 2
+  },
+  {
+    "id": "eating-drinking-after",
+    "categoryId": "eating-drinking",
+    "title": "After eating",
+    "phase": "after",
+    "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ",
+    "transliteration": "Al-hamdu lillāhi alladhī at'amanī hādhā wa razaqanīhi min ghayri hawlin minnī wa lā quwwah.",
+    "translation": "Praise belongs to Allah, who fed me this and provided it for me without any power or strength of my own.",
+    "etiquette": ["Say after the meal."],
+    "sources": [
+      {
+        "collection": "Jami' at-Tirmidhi",
+        "reference": "3458",
+        "url": "https://sunnah.com/tirmidhi:3458",
+        "grade": "Hasan gharīb—al-Tirmidhi; Hasan—Darussalam"
+      }
+    ],
+    "order": 3
+  },
+  {
+    "id": "eating-drinking-guest",
+    "categoryId": "eating-drinking",
+    "title": "A guest’s prayer for the host",
+    "phase": "after",
+    "arabic": "اللَّهُمَّ بَارِكْ لَهُمْ فِيمَا رَزَقْتَهُمْ وَاغْفِرْ لَهُمْ وَارْحَمْهُمْ",
+    "transliteration": "Allāhumma bārik lahum fīmā razaqtahum waghfir lahum warhamhum.",
+    "translation": "O Allah, bless what You have provided them, forgive them, and have mercy on them.",
+    "etiquette": [
+      "A guest may supplicate for the people who offered hospitality."
+    ],
+    "sources": [
+      {
+        "collection": "Sahih Muslim",
+        "reference": "2042a",
+        "url": "https://sunnah.com/muslim:2042a"
+      }
+    ],
+    "order": 4
+  }
+]

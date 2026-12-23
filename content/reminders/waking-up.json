@@ -1,0 +1,28 @@
+[
+  {
+    "id": "waking-up-praise",
+    "categoryId": "waking-up",
+    "title": "Praise Allah upon waking",
+    "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+    "transliteration": "Al-hamdu lillāhi alladhī ahyānā ba'da mā amātanā wa ilayhi an-nushūr.",
+    "translation": "Praise belongs to Allah, who restored us to life after causing us to die, and to Him is the resurrection.",
+    "etiquette": [
+      "Say upon waking.",
+      "Another report describes wiping sleep from the face and reciting the final ten verses of Āl 'Imrān when rising during the night."
+    ],
+    "sources": [
+      {
+        "collection": "Sahih al-Bukhari",
+        "reference": "6312",
+        "url": "https://sunnah.com/bukhari:6312"
+      },
+      {
+        "collection": "Sahih al-Bukhari",
+        "reference": "183",
+        "url": "https://sunnah.com/bukhari:183"
+      }
+    ],
+    "notes": "Sahih al-Bukhari 183 is cited for the additional action. The verses of Āl 'Imrān are not reproduced here.",
+    "order": 1
+  }
+]
