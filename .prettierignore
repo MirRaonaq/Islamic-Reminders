@@ -1,6 +1,7 @@
 AGENTS.md
 docs/
 package-lock.json
+eval/.venv/
 
 # Installed Squad coordinator, skills, and upstream templates.
 .github/agents/squad.agent.md

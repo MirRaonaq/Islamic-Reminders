@@ -24,6 +24,12 @@ npm test
 npm run build      # Write production files to dist/
 ```
 
+## Ask tab retrieval evaluation
+
+See the [benchmark results](eval/RESULTS.md) for the labeled query set,
+retrieval and refusal metrics, and reproduction steps. The Python benchmark is
+separate from the PWA and its build.
+
 ## Deploy
 
 Set **Settings > Pages > Build and deployment > Source** to **GitHub Actions**
