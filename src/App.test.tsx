@@ -143,6 +143,16 @@ test("renders a reminder in reading order with accessible Arabic and an offline 
   });
 });
 
+test("labels a Qur'an citation with its source host", () => {
+  window.location.hash = "#/reminder/entering-home-remember";
+  render(<App />);
+
+  const link = screen.getByRole("link", {
+    name: /Open on quran\.com.*24:61/,
+  });
+  expect(link).toHaveAttribute("href", "https://quran.com/24/61");
+});
+
 test("persists the transliteration and translation display preferences", async () => {
   const reminder = bathroomRecitation();
   window.location.hash = "#/settings";

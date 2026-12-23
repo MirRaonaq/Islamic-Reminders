@@ -2,7 +2,7 @@
 
 import { readdirSync, readFileSync } from "node:fs";
 import { expect, test } from "vitest";
-import { categorySchema, reminderSchema } from "./schema";
+import { categorySchema, reminderSchema, sourceSchema } from "./schema";
 
 const contentDir = new URL("../../content/", import.meta.url);
 const remindersDir = new URL("reminders/", contentDir);
@@ -94,6 +94,16 @@ test("categories cover spec §4 in its order", () => {
   );
 });
 
+test("accepts Qur'an verse citations without a hadith grade", () => {
+  expect(
+    sourceSchema.safeParse({
+      collection: "Qur'an",
+      reference: "24:61",
+      url: "https://quran.com/24/61",
+    }).success,
+  ).toBe(true);
+});
+
 test.each([
   {
     description: "a malformed source URL",
@@ -101,7 +111,7 @@ test.each([
     value: "not-a-url",
   },
   {
-    description: "a URL outside Sunnah.com",
+    description: "a URL outside the supported source hosts",
     field: "url",
     value: "https://example.invalid/report",
   },

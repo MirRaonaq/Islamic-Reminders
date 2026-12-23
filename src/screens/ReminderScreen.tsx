@@ -62,6 +62,7 @@ function ToggleChip({
 
 function Citation({ source }: { source: Source }) {
   const citation = `${source.collection} ${source.reference}`;
+  const host = new URL(source.url).hostname;
   return (
     <li className="py-1">
       <p className="text-citation font-medium text-ink">
@@ -78,7 +79,7 @@ function Citation({ source }: { source: Source }) {
         rel="noreferrer"
         className="-ms-1 inline-flex min-h-11 items-center gap-1 rounded-md px-1 text-citation text-accent underline decoration-accent/40 underline-offset-4"
       >
-        Open on sunnah.com
+        Open on {host}
         <span className="sr-only"> ({citation})</span>
         <ExternalIcon className="size-4" />
       </a>

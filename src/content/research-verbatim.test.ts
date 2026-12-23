@@ -76,7 +76,7 @@ const researchByField = Object.fromEntries(
 const researchGrades = [...researchValues("Grade")];
 const researchUrls = new Set(
   Array.from(
-    doc.matchAll(/\]\((https:\/\/sunnah\.com\/[^)\s]+)\)/g),
+    doc.matchAll(/\]\((https:\/\/(?:sunnah\.com|quran\.com)\/[^)\s]+)\)/g),
     ([, url]) => url,
   ),
 );
@@ -132,6 +132,15 @@ describe.each(reminders.map((reminder) => [reminder.id, reminder] as const))(
           researchUrls.has(url),
           `${location}.url ${url} is not linked in the research doc`,
         ).toBe(true);
+
+        const quranReference =
+          /^https:\/\/quran\.com\/([1-9]\d*)\/([1-9]\d*)$/.exec(url);
+        if (quranReference) {
+          expect(collection).toBe("Qur'an");
+          expect(reference).toBe(`${quranReference[1]}:${quranReference[2]}`);
+          expect(grade).toBeUndefined();
+          return;
+        }
 
         const [, slug, number] =
           /^https:\/\/sunnah\.com\/([a-z][a-z0-9-]*):(.+)$/.exec(url) ?? [];

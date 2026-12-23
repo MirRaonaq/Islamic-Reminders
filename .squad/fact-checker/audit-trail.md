@@ -47,3 +47,11 @@ Verdict totals: 23 ✅ Verified, 2 ⚠️ Unverified, 1 ❌ Contradicted (26 tot
 - **Bedtime Qur’an practice — Arabic/transliteration/translation fields:** intentionally absent pending reviewed Qur’an text and licensed transliteration/translation, as the research and JSON note state.
 
 Verification limits: all Sunnah.com reports cited by the current reminders and the above relevant caveat reports were retrieved. No religious text was normalized or repaired. Translation licensing and school-specific jurisprudential conclusions were outside this report’s factual source check.
+
+## Re-verification — corrected fields (2026-12-23)
+
+- ✅ **eating-drinking-before** — The JSON note now cites [Sahih al-Bukhari 5617](https://sunnah.com/bukhari:5617), which explicitly reports drinking Zamzam while standing, supporting the note’s qualification that not all standing is labeled forbidden. The primary [Bukhari 5376](https://sunnah.com/bukhari:5376) citation remains correct for the eating instruction. **Human review:** research §8 still points to Muslim 2024a for the standing-report caveat; that research citation remains non-supporting and should be reconciled separately.
+- ✅ **masjid-light** — The JSON etiquette and note accurately limit [Sahih al-Bukhari 6316](https://sunnah.com/bukhari:6316) to the authentic supplication’s night-prayer/Fajr context and expressly avoid claiming mosque-travel timing. The report text confirms that context and the cited wording. **Human review:** retain the caveat that this citation does not establish saying the supplication while walking to a mosque.
+- ✅ **entering-home-remember** — The JSON now includes [Qur’an 24:61](https://quran.com/24/61), whose text refers to greeting when entering houses; [Sahih Muslim 2018a](https://sunnah.com/muslim:2018a) supports remembering Allah on entry and while eating. The two metadata citations therefore match the two distinct claims. **Human review:** greeting-related hadith grading caveats in the existing note remain appropriately disclosed.
+
+Only `.squad/fact-checker/audit-trail.md` was modified by this re-verification.

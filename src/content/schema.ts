@@ -10,6 +10,7 @@ const order = z.int().nonnegative();
 
 const reportUrl =
   /^https:\/\/sunnah\.com\/(?:([a-z][a-z0-9-]*):[1-9]\d*[a-z]?|urn\/[1-9]\d*)$/;
+const quranVerseUrl = /^https:\/\/quran\.com\/[1-9]\d*\/[1-9]\d*$/;
 
 export const sourceSchema = z
   .strictObject({
@@ -17,12 +18,23 @@ export const sourceSchema = z
     reference: text,
     url: z
       .string()
-      .regex(reportUrl, "Expected a canonical HTTPS Sunnah.com report URL"),
+      .refine(
+        (url) => reportUrl.test(url) || quranVerseUrl.test(url),
+        "Expected a canonical HTTPS Sunnah.com report or Quran.com verse URL",
+      ),
     grade: text.optional(),
   })
   .refine(
+    ({ collection, url }) =>
+      (collection === "Qur'an") === quranVerseUrl.test(url),
+    {
+      path: ["collection"],
+      message: "Qur'an sources must use a canonical Quran.com verse URL",
+    },
+  )
+  .refine(
     ({ collection, url, grade }) => {
-      if (grade !== undefined) return true;
+      if (grade !== undefined || collection === "Qur'an") return true;
 
       const reportCollection = reportUrl.exec(url)?.[1];
       return (
