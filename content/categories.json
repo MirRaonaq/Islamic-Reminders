@@ -1,0 +1,14 @@
+[
+  {
+    "id": "bathroom",
+    "title": "Bathroom",
+    "icon": "bath",
+    "order": 1
+  },
+  {
+    "id": "leaving-home",
+    "title": "Leaving Home",
+    "icon": "door-open",
+    "order": 2
+  }
+]

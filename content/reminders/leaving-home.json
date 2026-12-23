@@ -1,0 +1,21 @@
+[
+  {
+    "id": "leaving-home-entrust",
+    "categoryId": "leaving-home",
+    "title": "Entrust yourself to Allah",
+    "phase": "during",
+    "arabic": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ، لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+    "transliteration": "Bismillāh, tawakkaltu 'alā Allāh, lā hawla wa lā quwwata illā billāh.",
+    "translation": "In Allah’s name; I rely on Allah. There is no might or power except through Allah.",
+    "etiquette": ["Say when leaving home."],
+    "sources": [
+      {
+        "collection": "Sunan Abi Dawud",
+        "reference": "5095",
+        "url": "https://sunnah.com/abudawud:5095",
+        "grade": "Sahih—al-Albani"
+      }
+    ],
+    "order": 1
+  }
+]
