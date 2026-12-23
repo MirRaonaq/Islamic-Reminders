@@ -40,3 +40,6 @@ Vite + React + TypeScript, Tailwind CSS, vite-plugin-pwa, Vitest + React Testing
 - Small, focused PRs tied to one issue.
 - Include screenshots (mobile viewport) for UI changes.
 - Content PRs: list every added/changed reminder with its source.
+
+## Squad
+- To work with the repo's [Squad team](.squad/team.md), run `copilot --agent squad` from the repository root and describe the task. This file remains authoritative for all members.

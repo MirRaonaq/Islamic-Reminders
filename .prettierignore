@@ -1,3 +1,8 @@
 AGENTS.md
 docs/
 package-lock.json
+
+# Installed Squad coordinator, skills, and upstream templates.
+.github/agents/squad.agent.md
+.github/skills/
+.squad/templates/
