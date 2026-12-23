@@ -194,6 +194,25 @@ export function ChevronRightIcon({ className }: IconProps) {
   );
 }
 
+export function ClearIcon({ className }: IconProps) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      aria-hidden="true"
+      focusable="false"
+      className={className}
+    >
+      <circle cx="12" cy="12" r="9" fill="currentColor" />
+      <path
+        d="m9 9 6 6M15 9l-6 6"
+        stroke="var(--app-surface)"
+        strokeWidth={2}
+        strokeLinecap="round"
+      />
+    </svg>
+  );
+}
+
 export function ExternalIcon({ className }: IconProps) {
   return (
     <Svg className={className}>

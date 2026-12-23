@@ -186,6 +186,193 @@ test("persists the transliteration and translation display preferences", async (
   expect(screen.getByText(reminder.transliteration!)).toBeVisible();
 });
 
+test.each([
+  ["title", "  BEFORE, ENTERING  "],
+  ["English meaning", "female devils"],
+  ["transliteration", "AUDHU BIKA"],
+  ["Arabic without harakat", "الخبائث"],
+])("finds a reminder locally by %s", (_field, query) => {
+  const reminder = bathroomRecitation();
+  window.location.hash = "#/search";
+  render(<App />);
+
+  fireEvent.change(
+    screen.getByRole("searchbox", { name: "Search reminders" }),
+    {
+      target: { value: query },
+    },
+  );
+
+  const results = within(screen.getByRole("list", { name: "Results" }));
+  expect(
+    results.getByRole("link", {
+      name: /Before entering the bathroom.*Bathroom/,
+    }),
+  ).toHaveAttribute("href", `#/reminder/${reminder.id}`);
+  expect(screen.getByRole("status")).toHaveTextContent(/\d+ results?/);
+});
+
+test("focuses the search field when opening the empty Search tab", async () => {
+  render(<App />);
+
+  fireEvent.click(screen.getByRole("link", { name: "Search" }));
+  expect(
+    await screen.findByRole("searchbox", { name: "Search reminders" }),
+  ).toHaveFocus();
+});
+
+test("clears a no-result query and finds reminders by category", () => {
+  window.location.hash = "#/search";
+  render(<App />);
+
+  const input = screen.getByRole("searchbox", {
+    name: "Search reminders",
+  });
+  const suggestions = screen.getByRole("region", { name: "Try" });
+
+  fireEvent.change(input, { target: { value: "  " } });
+  expect(suggestions).toBeVisible();
+  expect(
+    screen.queryByRole("list", { name: "Results" }),
+  ).not.toBeInTheDocument();
+
+  fireEvent.change(input, { target: { value: "zz-no-such-reminder" } });
+  expect(screen.getByRole("status")).toHaveTextContent("No results");
+  expect(screen.queryByRole("region", { name: "Try" })).not.toBeInTheDocument();
+
+  const clear = within(screen.getByRole("search")).getByRole("button", {
+    name: "Clear search",
+  });
+  clear.focus();
+  fireEvent.click(clear);
+  expect(input).toHaveValue("");
+  expect(input).toHaveFocus();
+  expect(screen.getByRole("status")).toBeEmptyDOMElement();
+
+  fireEvent.click(screen.getByRole("button", { name: "Sleeping" }));
+  expect(input).toHaveValue("Sleeping");
+  expect(
+    within(screen.getByRole("list", { name: "Results" })).getByRole("link", {
+      name: /On going to bed.*Sleeping/,
+    }),
+  ).toBeVisible();
+});
+
+test("opens a search result without changing its Arabic and returns to the same query", async () => {
+  const reminder = bathroomRecitation();
+  window.location.hash = "#/search";
+  const { container } = render(<App />);
+
+  const query = "الخبائث";
+  fireEvent.change(
+    screen.getByRole("searchbox", { name: "Search reminders" }),
+    {
+      target: { value: query },
+    },
+  );
+  fireEvent.click(
+    screen.getByRole("link", { name: /^Before entering the bathroom/ }),
+  );
+
+  expect(
+    await screen.findByRole("heading", { name: reminder.title, level: 1 }),
+  ).toHaveFocus();
+  const arabic = container.querySelector('[lang="ar"]');
+  expect(arabic).toHaveAttribute("dir", "rtl");
+  expect(arabic?.textContent).toBe(reminder.arabic);
+
+  fireEvent.click(screen.getByRole("link", { name: "Back to Search" }));
+  expect(
+    await screen.findByRole("searchbox", { name: "Search reminders" }),
+  ).toHaveValue(query);
+  expect(
+    screen.getByRole("link", { name: /^Before entering the bathroom/ }),
+  ).toBeVisible();
+});
+
+test("saves a favorite, reopens it after remount, and removes it from Favorites", async () => {
+  const reminder = bathroomRecitation();
+  window.location.hash = `#/reminder/${reminder.id}`;
+  const first = render(<App />);
+
+  fireEvent.click(
+    screen.getByRole("button", { name: "Favorite", pressed: false }),
+  );
+  expect(
+    screen.getByRole("button", { name: "Favorite", pressed: true }),
+  ).toBeVisible();
+  expect(screen.getByRole("status")).toHaveTextContent("Added to Favorites");
+
+  fireEvent.click(screen.getByRole("link", { name: "Favorites" }));
+  await screen.findByRole("list", { name: "Saved reminders" });
+  first.unmount();
+  const second = render(<App />);
+
+  const saved = within(screen.getByRole("list", { name: "Saved reminders" }));
+  fireEvent.click(
+    saved.getByRole("link", { name: /^Before entering the bathroom/ }),
+  );
+  expect(
+    await screen.findByRole("heading", { name: reminder.title, level: 1 }),
+  ).toHaveFocus();
+  fireEvent.click(
+    screen.getByRole("button", { name: "Favorite", pressed: true }),
+  );
+  expect(
+    screen.getByRole("button", { name: "Favorite", pressed: false }),
+  ).toBeVisible();
+  expect(screen.getByRole("status")).toHaveTextContent(
+    "Removed from Favorites",
+  );
+
+  fireEvent.click(screen.getByRole("link", { name: "Back to Favorites" }));
+  expect(
+    await screen.findByRole("heading", { name: "No favorites yet" }),
+  ).toBeVisible();
+  second.unmount();
+  render(<App />);
+
+  expect(
+    screen.queryByRole("list", { name: "Saved reminders" }),
+  ).not.toBeInTheDocument();
+  fireEvent.click(screen.getByRole("link", { name: "Browse reminders" }));
+  expect(
+    await screen.findByRole("region", { name: "Browse by moment" }),
+  ).toBeVisible();
+});
+
+test("persists forced Dark and Light modes and releases the override in System", () => {
+  window.location.hash = "#/settings";
+  let app = render(<App />);
+  const option = (name: string) =>
+    within(screen.getByRole("radiogroup", { name: "Appearance" })).getByRole(
+      "radio",
+      { name },
+    );
+  const root = document.documentElement;
+  expect(option("System")).toBeChecked();
+  expect(root.style.colorScheme).toBe("");
+
+  for (const [label, scheme] of [
+    ["Dark", "dark"],
+    ["Light", "light"],
+  ]) {
+    fireEvent.click(option(label));
+    expect(root.style.colorScheme).toBe(scheme);
+    app.unmount();
+    app = render(<App />);
+    expect(option(label)).toBeChecked();
+    expect(root.style.colorScheme).toBe(scheme);
+  }
+
+  fireEvent.click(option("System"));
+  app.unmount();
+  render(<App />);
+  expect(option("System")).toBeChecked();
+  expect(root).toHaveAttribute("data-appearance", "system");
+  expect(root.style.colorScheme).toBe("");
+});
+
 test("shows Not found with a Back control for unknown routes", () => {
   window.location.hash = "#/reminder/does-not-exist";
   render(<App />);

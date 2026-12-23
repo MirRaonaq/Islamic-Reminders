@@ -21,6 +21,8 @@
   --color-accent: var(--app-accent);
   --color-separator: var(--app-separator);
   --color-control-off: var(--app-control-off);
+  --color-fill: var(--app-fill);
+  --color-fill-selected: var(--app-fill-selected);
   --font-arabic: "Amiri", "Geeza Pro", serif;
 
   --text-tab: calc(0.75rem * var(--type-adjust));
@@ -42,8 +44,9 @@
 }
 
 /*
- * Colors live in CSS variables. A later appearance setting can force a theme
- * with <html data-appearance="light|dark">; otherwise the system decides.
+ * Colors live in CSS variables. The Appearance setting forces a theme with
+ * <html data-appearance="light|dark">; "system" (or no attribute) follows
+ * prefers-color-scheme.
  */
 :root {
   --type-adjust: 1;
@@ -55,6 +58,8 @@
   --app-accent: #475b48;
   --app-separator: #d9d0c1;
   --app-control-off: #8c8275;
+  --app-fill: #ebe4d6;
+  --app-fill-selected: #fffdf8;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -67,6 +72,8 @@
     --app-accent: #b0c1a8;
     --app-separator: #4a433b;
     --app-control-off: #857b70;
+    --app-fill: #38332d;
+    --app-fill-selected: #5c544a;
   }
 }
 
@@ -79,6 +86,8 @@
   --app-accent: #b0c1a8;
   --app-separator: #4a433b;
   --app-control-off: #857b70;
+  --app-fill: #38332d;
+  --app-fill-selected: #5c544a;
 }
 
 @media (hover: none) and (pointer: coarse) {
@@ -147,6 +156,15 @@ body {
 }
 
 @layer components {
+  .search-field {
+    appearance: none;
+  }
+
+  .search-field::-webkit-search-cancel-button,
+  .search-field::-webkit-search-decoration {
+    appearance: none;
+  }
+
   .switch {
     appearance: none;
     position: relative;

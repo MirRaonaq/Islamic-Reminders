@@ -26,6 +26,28 @@
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
     <link rel="icon" type="image/png" href="/icons/icon-192.png" />
     <title>Islamic Reminders</title>
+    <script>
+      // Apply the saved Appearance before first paint (see src/appearance.ts).
+      (function () {
+        var appearance = "system";
+        try {
+          var saved = JSON.parse(localStorage.getItem("ir:v1:appearance"));
+          if (saved === "light" || saved === "dark") appearance = saved;
+        } catch (error) {
+          // Fall back to System.
+        }
+        var root = document.documentElement;
+        root.dataset.appearance = appearance;
+        if (appearance === "system") return;
+        root.style.colorScheme = appearance;
+        var color = appearance === "dark" ? "#211e1a" : "#f7f3eb";
+        document
+          .querySelectorAll('meta[name="theme-color"]')
+          .forEach(function (meta) {
+            meta.content = color;
+          });
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

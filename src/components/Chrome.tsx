@@ -1,8 +1,15 @@
 import type { MouseEvent, ReactNode } from "react";
-import { href, useNavigation, type Route } from "../router";
-import { BrowseIcon, ChevronLeftIcon, SearchIcon, StarIcon } from "./Icons";
+import type { Reminder } from "../content/catalog";
+import { href, useNavigation } from "../router";
+import {
+  BrowseIcon,
+  ChevronLeftIcon,
+  ChevronRightIcon,
+  SearchIcon,
+  StarIcon,
+} from "./Icons";
 
-type Back = { to: string; label: string };
+export type Back = { to: string; label: string };
 
 function BackLink({ to, label }: Back) {
   const { goBack } = useNavigation();
@@ -63,39 +70,37 @@ export function BarButton({
   );
 }
 
+export type Section = "browse" | "search" | "favorites";
+
 const tabs = [
-  { section: "browse", label: "Browse", to: href.browse(), Icon: BrowseIcon },
-  { section: "search", label: "Search", to: href.search(), Icon: SearchIcon },
-  {
-    section: "favorites",
-    label: "Favorites",
-    to: href.favorites(),
-    Icon: StarIcon,
-  },
+  { section: "browse", label: "Browse", Icon: BrowseIcon },
+  { section: "search", label: "Search", Icon: SearchIcon },
+  { section: "favorites", label: "Favorites", Icon: StarIcon },
 ] as const;
 
-function sectionOf(route: Route) {
-  if (route.name === "search" || route.name === "favorites") return route.name;
-  return "browse";
-}
-
-export function TabBar({ route }: { route: Route }) {
-  const section = sectionOf(route);
-
+/** Bottom links go to section roots. Search can retain its current query. */
+export function TabBar({
+  section,
+  atRoot,
+  targets,
+}: {
+  section: Section;
+  atRoot: boolean;
+  targets: Record<Section, string>;
+}) {
   return (
     <nav
       aria-label="Tabs"
       className="sticky bottom-0 z-10 border-t border-separator bg-surface pb-safe"
     >
       <ul className="mx-auto flex w-full max-w-[40rem] px-page">
-        {tabs.map(({ section: id, label, to, Icon }) => {
+        {tabs.map(({ section: id, label, Icon }) => {
           const selected = id === section;
-          const atRoot = selected && route.name === id;
           return (
             <li key={id} className="flex-1">
               <a
-                href={to}
-                aria-current={atRoot ? "page" : selected ? "true" : undefined}
+                href={targets[id]}
+                aria-current={selected ? (atRoot ? "page" : "true") : undefined}
                 className={`flex min-h-12 flex-col items-center justify-center gap-0.5 rounded-lg py-1.5 text-tab active:opacity-60 motion-safe:transition-opacity ${
                   selected
                     ? "font-semibold text-accent"
@@ -110,6 +115,46 @@ export function TabBar({ route }: { route: Route }) {
         })}
       </ul>
     </nav>
+  );
+}
+
+/** Grouped list of reminders, shared by Category, Search and Favorites. */
+export function ReminderList({
+  label,
+  items,
+  detail,
+}: {
+  label?: string;
+  items: readonly Reminder[];
+  detail: (reminder: Reminder) => string;
+}) {
+  return (
+    <ul
+      aria-label={label}
+      className="mt-5 divide-y divide-separator overflow-hidden rounded-2xl bg-surface shadow-[0_0_0_1px_var(--app-separator)]"
+    >
+      {items.map((reminder) => {
+        const text = detail(reminder);
+        return (
+          <li key={reminder.id}>
+            <a
+              href={href.reminder(reminder.id)}
+              className="flex min-h-14 items-center gap-3 px-4 py-3 focus-visible:outline-offset-[-2px] active:bg-separator/40 motion-safe:transition-colors"
+            >
+              <span className="min-w-0 flex-1">
+                <span className="block text-pretty">{reminder.title}</span>
+                {text && (
+                  <span className="block text-footnote text-secondary">
+                    {text}
+                  </span>
+                )}
+              </span>
+              <ChevronRightIcon className="size-4 flex-none text-secondary" />
+            </a>
+          </li>
+        );
+      })}
+    </ul>
   );
 }
 

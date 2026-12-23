@@ -1,12 +1,13 @@
-import type { ReactNode } from "react";
-import { Page, TopBar } from "../components/Chrome";
-import { ExternalIcon } from "../components/Icons";
+import { useState, type ReactNode } from "react";
+import { Page, TopBar, type Back } from "../components/Chrome";
+import { ExternalIcon, StarIcon } from "../components/Icons";
 import {
   getCategory,
   phaseLabel,
   type Reminder,
   type Source,
 } from "../content/catalog";
+import { useFavorites } from "../favorites";
 import { preferenceKeys, useBooleanPreference } from "../preferences";
 import { href } from "../router";
 
@@ -92,7 +93,42 @@ function repeatLabel(reminder: Reminder, times: number) {
   return times === 1 ? `${verb} once` : `${verb} ${times} times`;
 }
 
-export function ReminderScreen({ reminder }: { reminder: Reminder }) {
+function FavoriteButton({ reminder }: { reminder: Reminder }) {
+  const { isFavorite, setFavorite } = useFavorites();
+  const [announcement, setAnnouncement] = useState("");
+  const saved = isFavorite(reminder.id);
+
+  function toggle() {
+    setFavorite(reminder.id, !saved);
+    setAnnouncement(saved ? "Removed from Favorites" : "Added to Favorites");
+  }
+
+  return (
+    <>
+      <button
+        type="button"
+        aria-pressed={saved}
+        aria-label="Favorite"
+        onClick={toggle}
+        className="-me-2 inline-flex size-11 items-center justify-center rounded-lg text-accent active:opacity-60 motion-safe:transition-opacity"
+      >
+        <StarIcon className="size-6" filled={saved} />
+      </button>
+      <span role="status" className="sr-only">
+        {announcement}
+      </span>
+    </>
+  );
+}
+
+export function ReminderScreen({
+  reminder,
+  back: backOverride,
+}: {
+  reminder: Reminder;
+  /** Where Back goes when the reminder was opened from Search or Favorites. */
+  back?: Back;
+}) {
   const category = getCategory(reminder.categoryId);
   const [showTransliteration, setShowTransliteration] = useBooleanPreference(
     preferenceKeys.showTransliteration,
@@ -101,9 +137,11 @@ export function ReminderScreen({ reminder }: { reminder: Reminder }) {
     preferenceKeys.showTranslation,
   );
 
-  const back = category
-    ? { to: href.category(category.id), label: category.title }
-    : { to: href.browse(), label: "Browse" };
+  const back =
+    backOverride ??
+    (category
+      ? { to: href.category(category.id), label: category.title }
+      : { to: href.browse(), label: "Browse" });
   const eyebrow = [
     category?.title,
     reminder.phase && phaseLabel[reminder.phase],
@@ -113,7 +151,10 @@ export function ReminderScreen({ reminder }: { reminder: Reminder }) {
 
   return (
     <>
-      <TopBar back={back} />
+      <TopBar
+        back={back}
+        trailing={<FavoriteButton key={reminder.id} reminder={reminder} />}
+      />
       <Page title={reminder.title} eyebrow={eyebrow || undefined} size="detail">
         <article>
           {reminder.arabic && (

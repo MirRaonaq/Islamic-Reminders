@@ -1,5 +1,5 @@
 import { BarButton, Page, TopBar } from "../components/Chrome";
-import { CategoryIcon } from "../components/Icons";
+import { CategoryIcon, SearchIcon } from "../components/Icons";
 import { categories, countLabel, reminderCount } from "../content/catalog";
 import { href } from "../router";
 
@@ -10,6 +10,13 @@ export function BrowseScreen() {
         trailing={<BarButton href={href.settings()}>Settings</BarButton>}
       />
       <Page title="Islamic Reminders">
+        <a
+          href={href.search()}
+          className="mt-4 flex min-h-11 items-center gap-2 rounded-xl bg-fill px-3 text-body text-secondary active:opacity-70 motion-safe:transition-opacity"
+        >
+          <SearchIcon className="size-5 flex-none" />
+          <span>Search reminders</span>
+        </a>
         <section aria-labelledby="browse-heading" className="mt-6">
           <h2
             id="browse-heading"

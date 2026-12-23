@@ -52,6 +52,11 @@ for (const reminder of reminders) {
   remindersByCategory.set(reminder.categoryId, list);
 }
 
+/** Every reminder, grouped by category order (the order users browse in). */
+export const catalogOrder: readonly Reminder[] = categories.flatMap(
+  (category) => remindersByCategory.get(category.id) ?? [],
+);
+
 export function getCategory(id: string): Category | undefined {
   return categoryById.get(id);
 }
@@ -76,5 +81,15 @@ export const phaseLabel: Record<NonNullable<Reminder["phase"]>, string> = {
   during: "During",
   after: "After",
 };
+
+/** "Bathroom · Before" — where a reminder lives, for lists outside Browse. */
+export function placeLabel(reminder: Reminder) {
+  return [
+    getCategory(reminder.categoryId)?.title,
+    reminder.phase && phaseLabel[reminder.phase],
+  ]
+    .filter(Boolean)
+    .join(" · ");
+}
 
 export type { Category, Reminder, Source } from "./schema";
