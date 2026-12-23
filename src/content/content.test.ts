@@ -90,6 +90,7 @@ test("categories cover spec §4 in its order", () => {
       "traveling",
       "sneezing",
       "distress",
+      "rain",
     ].map((id, index) => ({ id, order: index + 1 })),
   );
 });

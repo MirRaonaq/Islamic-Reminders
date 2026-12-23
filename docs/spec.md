@@ -55,6 +55,7 @@ Some reminders are **etiquette-only** (no dua), e.g. "Exit with the right foot."
 10. Traveling (riding / starting a journey)
 11. Sneezing (and replying)
 12. Distress / anxiety
+13. Rain — when it rains / after rain / excessive rain
 
 Target: **~40–60 reminders**, each with a verified source.
 
