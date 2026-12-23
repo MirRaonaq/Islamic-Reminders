@@ -20,7 +20,8 @@ This is a **research draft, not a fatwa or publication-ready religious text**. T
 | Traveling | 2 | 2 | 0 |
 | Sneezing | 1 | 1 | 0 |
 | Distress and grief | 2 | 2 | 0 |
-| **Total** | **26** | **26** | **0** |
+| Rain | 6 | 6 | 0 |
+| **Total** | **32** | **32** | **0** |
 
 “Verified” here means the cited source and principal wording or practice were checked. It does **not** certify every possible variant or resolve all legal disagreements.
 
@@ -330,10 +331,90 @@ This is a **research draft, not a fatwa or publication-ready religious text**. T
 - **Repeat:** No fixed count or morning/evening schedule stated in this report.
 - **Notes:** A similar story explicitly assigning morning and evening is graded **da'if by al-Albani**: [Abi Dawud 1555](https://sunnah.com/abudawud:1555). The weakness of that particular story does not negate the independently authenticated Bukhari wording.
 
+## 13. Rain
+
+The Arabic below was copied from the fetched Sunnah.com report pages on 2026-12-23. Only the quoted supplication is shown, not the surrounding narration.
+
+### 27. Asking for rain in drought
+
+- **Arabic:** اللَّهُمَّ أَغِثْنَا، اللَّهُمَّ أَغِثْنَا، اللَّهُمَّ أَغِثْنَا
+- **Transliteration:** Allāhumma aghithnā, Allāhumma aghithnā, Allāhumma aghithnā.
+- **Translation:** O Allah, relieve us with rain; O Allah, relieve us with rain; O Allah, relieve us with rain.
+- **Etiquette:** In the report, a man asked for rain because livestock and property were perishing; the Prophet ﷺ raised his hands and said this during the Friday sermon.
+- **Source:** [Sahih al-Bukhari 1014](https://sunnah.com/bukhari:1014).
+- **Grade:** Sahih—al-Bukhari.
+- **Repeat:** The quoted wording is said **three times**.
+- **Notes:** [Bukhari 1013](https://sunnah.com/bukhari:1013), the same incident through another chain, has **اللَّهُمَّ اسْقِنَا** three times instead. Keep the two wordings separate. The formal rain prayer (*salat al-istisqa'*) and its procedure are not covered here. **Not shipped in the app yet:** it belongs to the sermon/*istisqa'* context rather than everyday etiquette; see the review list below.
+
+### 28. When rain clouds appear
+
+- **Arabic:** اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّهَا
+- **Transliteration:** Allāhumma innī a'ūdhu bika min sharrihā.
+- **Translation:** O Allah, I seek Your protection from its harm.
+- **Etiquette:** On seeing a cloud forming on the horizon, set aside what you are doing and seek Allah’s protection from its harm.
+- **Source:** [Sunan Abi Dawud 5099](https://sunnah.com/abudawud:5099).
+- **Grade:** Sahih—al-Albani.
+- **Repeat:** No fixed count stated.
+- **Notes:** The same report continues that if rain fell he said **اللَّهُمَّ صَيِّبًا هَنِيئًا**. The report says he left what he was doing “even if he was in prayer”; how that applies to prayer is a legal question for scholar review, so the app does not mention it.
+
+### 29. When it rains
+
+- **Arabic:** صَيِّبًا نَافِعًا
+- **Transliteration:** Sayyiban nāfi'an.
+- **Translation:** May it be a beneficial rainfall.
+- **Etiquette:** Say when you see rain.
+- **Source:** [Sahih al-Bukhari 1032](https://sunnah.com/bukhari:1032).
+- **Grade:** Sahih—al-Bukhari.
+- **Repeat:** No fixed count stated.
+- **Notes:** Bukhari 1032 has no opening **اللَّهُمَّ**. Related verified wordings, kept separate: [Sunan an-Nasa'i 1523](https://sunnah.com/nasai:1523), **اللَّهُمَّ اجْعَلْهُ صَيِّبًا نَافِعًا** (Sahih—Darussalam); [Sunan Ibn Majah 3890](https://sunnah.com/ibnmajah:3890), **اللَّهُمَّ اجْعَلْهُ صَيِّبًا هَنِيئًا** (Sahih—Darussalam); and Abi Dawud 5099 above.
+
+### 30. Letting the rain touch you
+
+- **Etiquette:** When rain begins, uncover part of yourself so that some of the rain reaches you; the Prophet ﷺ did so and explained that the rain had only just come from its Lord.
+- **Source:** [Sahih Muslim 898](https://sunnah.com/muslim:898).
+- **Grade:** Sahih—Muslim.
+- **Repeat:** Not applicable.
+- **Notes:** The report says he drew back his garment (حَسَرَ ... ثَوْبَهُ) until rain reached him; it does not specify which part of the body. Observe normal modesty.
+
+### 31. After it has rained
+
+- **Arabic:** مُطِرْنَا بِفَضْلِ اللَّهِ وَرَحْمَتِهِ
+- **Transliteration:** Mutirnā bi-fadli Allāhi wa rahmatih.
+- **Translation:** We have been given rain through Allah’s favour and mercy.
+- **Etiquette:** Attribute the rain to Allah. The report condemns crediting rain to a particular star.
+- **Source:** [Sahih al-Bukhari 846](https://sunnah.com/bukhari:846).
+- **Grade:** Sahih—al-Bukhari.
+- **Repeat:** No fixed count stated.
+- **Notes:** This is a hadith qudsi reported after a rainy night at al-Hudaybiyah.
+
+### 32. When rain becomes excessive
+
+- **Arabic:** اللَّهُمَّ حَوَالَيْنَا وَلاَ عَلَيْنَا، اللَّهُمَّ عَلَى الآكَامِ وَالظِّرَابِ وَبُطُونِ الأَوْدِيَةِ وَمَنَابِتِ الشَّجَرِ
+- **Transliteration:** Allāhumma hawālaynā wa lā 'alaynā, Allāhumma 'alā al-ākāmi waz-zirābi wa butūni al-awdiyati wa manābiti ash-shajar.
+- **Translation:** O Allah, around us and not upon us. O Allah, upon the mounds and low hills, the valley floors, and the places where trees grow.
+- **Etiquette:** In the report, six days of rain were harming property and cutting off roads; the Prophet ﷺ raised his hands and asked for it to be turned away.
+- **Source:** [Sahih al-Bukhari 1014](https://sunnah.com/bukhari:1014).
+- **Grade:** Sahih—al-Bukhari.
+- **Repeat:** No fixed count stated.
+- **Notes:** [Bukhari 1013](https://sunnah.com/bukhari:1013) has a longer list of places: **اللَّهُمَّ عَلَى الآكَامِ وَالْجِبَالِ وَالآجَامِ وَالظِّرَابِ وَالأَوْدِيَةِ وَمَنَابِتِ الشَّجَرِ**. Show one wording at a time with its own source.
+
+**Excluded rain and thunder reports**
+
+- **Thunder supplication** — “اللَّهُمَّ لاَ تَقْتُلْنَا بِغَضَبِكَ وَلاَ تُهْلِكْنَا بِعَذَابِكَ وَعَافِنَا قَبْلَ ذَلِكَ”: graded **Da'if—Darussalam**, and al-Tirmidhi calls it *gharib*: [Jami' at-Tirmidhi 3450](https://sunnah.com/tirmidhi:3450). Excluded.
+- **Supplication during rainfall being answered:** [Abi Dawud 2540](https://sunnah.com/abudawud:2540) is graded by al-Albani as **sahih except for the words “and at the time of rain”** (صحيح دون ووقت المطر). The rain clause is excluded; the rest of the report is not about rain.
+
+**Needs human review (rain)**
+
+- The commonly circulated wording **“Allāhumma sayyiban nāfi'an”** was not found in the fetched reports: Bukhari 1032 omits **اللَّهُمَّ**, and Nasa'i 1523 adds **اجْعَلْهُ**. Do not display the combined form unless a scholar locates an authenticated report for it.
+- Whether to show the Nasa'i 1523, Ibn Majah 3890 and Abi Dawud 5099 rain wordings as separate reminders. They are verified but not shipped.
+- Whether the drought supplication from the Friday sermon should be presented to individuals outside the sermon or *istisqa'* context.
+- Parallel reports of Bukhari 846 in other collections, and any other thunder or wind adhkar, were not fetched or checked.
+
 ## Optional v2 candidates
 
 - **Mirror:** The prayer asking Allah to improve one’s character has supporting evidence, but its **specific attribution to looking in a mirror** is not established by the source’s cited assessment. See [Bulugh al-Maram’s note](https://sunnah.com/urn/2118550). Do not label it a verified “mirror dua” without further review.
-- **Marketplace, rain, wind, thunder, visiting the sick, anger:** Worth researching separately. Exact wording, grading and any prescribed counts remain **unverified in this report**.
+- **Rain:** Now verified in section 13 above; see its excluded and needs-review lists.
+- **Marketplace, wind, thunder, visiting the sick, anger:** Worth researching separately. Exact wording, grading and any prescribed counts remain **unverified in this report**. The one thunder report checked (Tirmidhi 3450) is weak; see section 13.
 
 ## References, licensing and release review
 

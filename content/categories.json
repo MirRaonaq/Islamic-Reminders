@@ -70,5 +70,11 @@
     "title": "Distress",
     "icon": "heart",
     "order": 12
+  },
+  {
+    "id": "rain",
+    "title": "Rain",
+    "icon": "cloud-rain",
+    "order": 13
   }
 ]

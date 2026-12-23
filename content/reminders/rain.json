@@ -1,0 +1,101 @@
+[
+  {
+    "id": "rain-clouds-appear",
+    "categoryId": "rain",
+    "title": "When rain clouds appear",
+    "phase": "before",
+    "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّهَا",
+    "transliteration": "Allāhumma innī a'ūdhu bika min sharrihā.",
+    "translation": "O Allah, I seek Your protection from its harm.",
+    "etiquette": [
+      "On seeing a cloud forming on the horizon, set aside what you are doing and seek Allah’s protection from its harm."
+    ],
+    "sources": [
+      {
+        "collection": "Sunan Abi Dawud",
+        "reference": "5099",
+        "url": "https://sunnah.com/abudawud:5099",
+        "grade": "Sahih—al-Albani"
+      }
+    ],
+    "order": 1
+  },
+  {
+    "id": "rain-when-it-rains",
+    "categoryId": "rain",
+    "title": "When it rains",
+    "phase": "during",
+    "arabic": "صَيِّبًا نَافِعًا",
+    "transliteration": "Sayyiban nāfi'an.",
+    "translation": "May it be a beneficial rainfall.",
+    "etiquette": ["Say when you see rain."],
+    "sources": [
+      {
+        "collection": "Sahih al-Bukhari",
+        "reference": "1032",
+        "url": "https://sunnah.com/bukhari:1032"
+      }
+    ],
+    "notes": "This report has no opening “Allāhumma”. Other authenticated wordings exist in other collections and are kept separate.",
+    "order": 2
+  },
+  {
+    "id": "rain-let-it-touch-you",
+    "categoryId": "rain",
+    "title": "Letting the rain touch you",
+    "phase": "during",
+    "etiquette": [
+      "When rain begins, uncover part of yourself so that some of the rain reaches you; the Prophet ﷺ did so and explained that the rain had only just come from its Lord."
+    ],
+    "sources": [
+      {
+        "collection": "Sahih Muslim",
+        "reference": "898",
+        "url": "https://sunnah.com/muslim:898"
+      }
+    ],
+    "notes": "The report does not specify which part of the body. Observe normal modesty.",
+    "order": 3
+  },
+  {
+    "id": "rain-after",
+    "categoryId": "rain",
+    "title": "After it has rained",
+    "phase": "after",
+    "arabic": "مُطِرْنَا بِفَضْلِ اللَّهِ وَرَحْمَتِهِ",
+    "transliteration": "Mutirnā bi-fadli Allāhi wa rahmatih.",
+    "translation": "We have been given rain through Allah’s favour and mercy.",
+    "etiquette": [
+      "Attribute the rain to Allah. The report condemns crediting rain to a particular star."
+    ],
+    "sources": [
+      {
+        "collection": "Sahih al-Bukhari",
+        "reference": "846",
+        "url": "https://sunnah.com/bukhari:846"
+      }
+    ],
+    "order": 5
+  },
+  {
+    "id": "rain-excessive",
+    "categoryId": "rain",
+    "title": "When rain becomes excessive",
+    "phase": "during",
+    "arabic": "اللَّهُمَّ حَوَالَيْنَا وَلاَ عَلَيْنَا، اللَّهُمَّ عَلَى الآكَامِ وَالظِّرَابِ وَبُطُونِ الأَوْدِيَةِ وَمَنَابِتِ الشَّجَرِ",
+    "transliteration": "Allāhumma hawālaynā wa lā 'alaynā, Allāhumma 'alā al-ākāmi waz-zirābi wa butūni al-awdiyati wa manābiti ash-shajar.",
+    "translation": "O Allah, around us and not upon us. O Allah, upon the mounds and low hills, the valley floors, and the places where trees grow.",
+    "etiquette": [
+      "In the report, six days of rain were harming property and cutting off roads; the Prophet ﷺ raised his hands and asked for it to be turned away."
+    ],
+    "sources": [
+      {
+        "collection": "Sahih al-Bukhari",
+        "reference": "1014",
+        "url": "https://sunnah.com/bukhari:1014"
+      }
+    ],
+    "notes": "Sahih al-Bukhari 1013 reports the same incident with a longer list of places; the wordings are kept separate.",
+    "order": 4
+  }
+]
