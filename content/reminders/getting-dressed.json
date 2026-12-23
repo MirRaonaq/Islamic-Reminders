@@ -1,0 +1,49 @@
+[
+  {
+    "id": "getting-dressed-garment",
+    "categoryId": "getting-dressed",
+    "title": "When putting on a garment",
+    "phase": "during",
+    "arabic": "الْحَمْدُ لِلَّهِ الَّذِي كَسَانِي هَذَا الثَّوْبَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ",
+    "transliteration": "Al-hamdu lillāhi alladhī kasānī hādhā ath-thawba wa razaqanīhi min ghayri hawlin minnī wa lā quwwah.",
+    "translation": "Praise belongs to Allah, who clothed me in this garment and provided it to me without any power or strength of my own.",
+    "etiquette": [
+      "Say when putting on the garment.",
+      "Beginning with the right side is supported by the general right-side preference."
+    ],
+    "sources": [
+      {
+        "collection": "Sunan Abi Dawud",
+        "reference": "4023",
+        "url": "https://sunnah.com/abudawud:4023",
+        "grade": "Hasan—al-Albani"
+      },
+      {
+        "collection": "Sahih al-Bukhari",
+        "reference": "168",
+        "url": "https://sunnah.com/bukhari:168"
+      }
+    ],
+    "notes": "Graded Hasan by al-Albani, excluding the report’s addition about later sins. Sahih al-Bukhari 168 is cited for the right-side preference.",
+    "order": 1
+  },
+  {
+    "id": "getting-dressed-new-garment",
+    "categoryId": "getting-dressed",
+    "title": "When wearing a new garment",
+    "phase": "during",
+    "arabic": "اللَّهُمَّ لَكَ الْحَمْدُ أَنْتَ كَسَوْتَنِيهِ، أَسْأَلُكَ خَيْرَهُ وَخَيْرَ مَا صُنِعَ لَهُ، وَأَعُوذُ بِكَ مِنْ شَرِّهِ وَشَرِّ مَا صُنِعَ لَهُ",
+    "transliteration": "Allāhumma laka al-hamd, anta kasawtanīh, as'aluka khayrahu wa khayra mā suni'a lah, wa a'ūdhu bika min sharrihi wa sharri mā suni'a lah.",
+    "translation": "O Allah, praise is Yours; You clothed me in it. I ask You for its good and the good for which it was made, and seek Your protection from its evil and the evil for which it was made.",
+    "etiquette": ["The report mentions naming the new garment."],
+    "sources": [
+      {
+        "collection": "Jami' at-Tirmidhi",
+        "reference": "1767",
+        "url": "https://sunnah.com/tirmidhi:1767",
+        "grade": "Hasan—Darussalam"
+      }
+    ],
+    "order": 2
+  }
+]

@@ -10,13 +10,14 @@
 
 ## Members
 
-| Name     | Role                    | Charter                             | Status    |
-| -------- | ----------------------- | ----------------------------------- | --------- |
-| lead     | Lead / Architect        | `.squad/agents/lead/charter.md`     | ✅ Active |
-| frontend | Frontend / UI Engineer  | `.squad/agents/frontend/charter.md` | ✅ Active |
-| platform | PWA / Platform Engineer | `.squad/agents/platform/charter.md` | ✅ Active |
-| content  | Content Curator         | `.squad/agents/content/charter.md`  | ✅ Active |
-| qa       | Tester / QA             | `.squad/agents/qa/charter.md`       | ✅ Active |
+| Name         | Role                        | Charter                                 | Status    |
+| ------------ | --------------------------- | --------------------------------------- | --------- |
+| lead         | Lead / Architect            | `.squad/agents/lead/charter.md`         | ✅ Active |
+| frontend     | Frontend / UI Engineer      | `.squad/agents/frontend/charter.md`     | ✅ Active |
+| platform     | PWA / Platform Engineer     | `.squad/agents/platform/charter.md`     | ✅ Active |
+| content      | Content Curator             | `.squad/agents/content/charter.md`      | ✅ Active |
+| qa           | Tester / QA                 | `.squad/agents/qa/charter.md`           | ✅ Active |
+| fact-checker | Fact Checker / Verification | `.squad/agents/fact-checker/charter.md` | ✅ Active |
 
 ## Project Context
 

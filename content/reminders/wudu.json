@@ -1,0 +1,43 @@
+[
+  {
+    "id": "wudu-before",
+    "categoryId": "wudu",
+    "title": "Before wudu",
+    "phase": "before",
+    "arabic": "بِسْمِ اللَّهِ",
+    "transliteration": "Bismillāh.",
+    "translation": "In the name of Allah.",
+    "etiquette": [
+      "Mention Allah’s name at the start; make the intention for purification."
+    ],
+    "sources": [
+      {
+        "collection": "Sunan Abi Dawud",
+        "reference": "101",
+        "url": "https://sunnah.com/abudawud:101",
+        "grade": "Sahih—al-Albani"
+      }
+    ],
+    "notes": "The hadith calls for mentioning Allah’s name; the short expression above is an implementation of that instruction. Authentication of reports about naming Allah at wudu, and the legal consequences of omission, are disputed.",
+    "order": 1
+  },
+  {
+    "id": "wudu-after",
+    "categoryId": "wudu",
+    "title": "After wudu",
+    "phase": "after",
+    "arabic": "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا عَبْدُ اللَّهِ وَرَسُولُهُ",
+    "transliteration": "Ashhadu an lā ilāha illā Allāh wa anna Muhammadan 'abdu Allāhi wa rasūluh.",
+    "translation": "I testify that none has the right to be worshipped except Allah and that Muhammad is Allah’s servant and messenger.",
+    "etiquette": ["Say after completing wudu well."],
+    "sources": [
+      {
+        "collection": "Sahih Muslim",
+        "reference": "234a",
+        "url": "https://sunnah.com/muslim:234a"
+      }
+    ],
+    "notes": "This is the wording of the linked Muslim report; longer versions occur elsewhere.",
+    "order": 2
+  }
+]

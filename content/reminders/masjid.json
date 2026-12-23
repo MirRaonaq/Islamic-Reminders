@@ -1,0 +1,59 @@
+[
+  {
+    "id": "masjid-light",
+    "categoryId": "masjid",
+    "title": "A prayer for light",
+    "phase": "before",
+    "arabic": "اللَّهُمَّ اجْعَلْ فِي قَلْبِي نُورًا، وَفِي بَصَرِي نُورًا، وَفِي سَمْعِي نُورًا، وَعَنْ يَمِينِي نُورًا، وَعَنْ يَسَارِي نُورًا، وَفَوْقِي نُورًا، وَتَحْتِي نُورًا، وَأَمَامِي نُورًا، وَخَلْفِي نُورًا، وَاجْعَلْ لِي نُورًا",
+    "transliteration": "Allāhumma ij'al fī qalbī nūran, wa fī basarī nūran, wa fī sam'ī nūran, wa 'an yamīnī nūran, wa 'an yasārī nūran, wa fawqī nūran, wa tahtī nūran, wa amāmī nūran, wa khalfī nūran, waj'al lī nūrā.",
+    "translation": "O Allah, place light in my heart, sight and hearing; light to my right and left, above and below me, before and behind me; and grant me light.",
+    "etiquette": [
+      "One may say this authentic supplication; the cited report places it in the context of night prayer and Fajr."
+    ],
+    "sources": [
+      {
+        "collection": "Sahih al-Bukhari",
+        "reference": "6316",
+        "url": "https://sunnah.com/bukhari:6316"
+      }
+    ],
+    "notes": "The linked report relates the supplication in the context of night prayer and Fajr; it does not explicitly state that this precise wording was said while walking to the mosque.",
+    "order": 1
+  },
+  {
+    "id": "masjid-enter",
+    "categoryId": "masjid",
+    "title": "Entering the masjid",
+    "phase": "during",
+    "arabic": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+    "transliteration": "Allāhumma iftah lī abwāba rahmatik.",
+    "translation": "O Allah, open the doors of Your mercy for me.",
+    "etiquette": ["Say on entry."],
+    "sources": [
+      {
+        "collection": "Sahih Muslim",
+        "reference": "713a",
+        "url": "https://sunnah.com/muslim:713a"
+      }
+    ],
+    "order": 2
+  },
+  {
+    "id": "masjid-exit",
+    "categoryId": "masjid",
+    "title": "Leaving the masjid",
+    "phase": "after",
+    "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ",
+    "transliteration": "Allāhumma innī as'aluka min fadlik.",
+    "translation": "O Allah, I ask You for Your bounty.",
+    "etiquette": ["Say on leaving."],
+    "sources": [
+      {
+        "collection": "Sahih Muslim",
+        "reference": "713a",
+        "url": "https://sunnah.com/muslim:713a"
+      }
+    ],
+    "order": 3
+  }
+]

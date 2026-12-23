@@ -1,36 +1,204 @@
 @import "tailwindcss" source("./");
 
+@font-face {
+  font-family: "Amiri";
+  src: url("/fonts/amiri-arabic-regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+/*
+ * Type tokens are rem-based so they follow the user's text size. On touch
+ * devices with WebKit, the root adopts the iOS Dynamic Type body size and
+ * --type-adjust rescales so that default text still lands on 17px body.
+ */
 @theme inline {
   --color-canvas: var(--app-canvas);
+  --color-surface: var(--app-surface);
   --color-ink: var(--app-ink);
   --color-secondary: var(--app-secondary);
   --color-accent: var(--app-accent);
+  --color-separator: var(--app-separator);
+  --color-control-off: var(--app-control-off);
+  --color-fill: var(--app-fill);
+  --color-fill-selected: var(--app-fill-selected);
+  --font-arabic: "Amiri", "Geeza Pro", serif;
+
+  --text-tab: calc(0.75rem * var(--type-adjust));
+  --text-tab--line-height: 1.2;
+  --text-footnote: calc(0.875rem * var(--type-adjust));
+  --text-footnote--line-height: 1.4;
+  --text-citation: calc(0.9375rem * var(--type-adjust));
+  --text-citation--line-height: 1.45;
+  --text-body: calc(1.0625rem * var(--type-adjust));
+  --text-body--line-height: 1.55;
+  --text-headline: calc(1.25rem * var(--type-adjust));
+  --text-headline--line-height: 1.3;
+  --text-title: calc(1.75rem * var(--type-adjust));
+  --text-title--line-height: 1.2;
+  --text-large-title: calc(2.125rem * var(--type-adjust));
+  --text-large-title--line-height: 1.15;
+  --text-arabic: calc(1.75rem * var(--type-adjust));
+  --text-arabic--line-height: 1.85;
 }
 
+/*
+ * Colors live in CSS variables. The Appearance setting forces a theme with
+ * <html data-appearance="light|dark">; "system" (or no attribute) follows
+ * prefers-color-scheme.
+ */
 :root {
-  color-scheme: light dark;
+  --type-adjust: 1;
+  color-scheme: light;
   --app-canvas: #f7f3eb;
+  --app-surface: #fffdf8;
   --app-ink: #292520;
   --app-secondary: #595147;
   --app-accent: #475b48;
+  --app-separator: #d9d0c1;
+  --app-control-off: #8c8275;
+  --app-fill: #ebe4d6;
+  --app-fill-selected: #fffdf8;
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-appearance="light"]) {
+    color-scheme: dark;
     --app-canvas: #211e1a;
+    --app-surface: #2c2823;
     --app-ink: #f3ece0;
     --app-secondary: #c4b8aa;
     --app-accent: #b0c1a8;
+    --app-separator: #4a433b;
+    --app-control-off: #857b70;
+    --app-fill: #38332d;
+    --app-fill-selected: #5c544a;
+  }
+}
+
+:root[data-appearance="dark"] {
+  color-scheme: dark;
+  --app-canvas: #211e1a;
+  --app-surface: #2c2823;
+  --app-ink: #f3ece0;
+  --app-secondary: #c4b8aa;
+  --app-accent: #b0c1a8;
+  --app-separator: #4a433b;
+  --app-control-off: #857b70;
+  --app-fill: #38332d;
+  --app-fill-selected: #5c544a;
+}
+
+@media (hover: none) and (pointer: coarse) {
+  @supports (font: -apple-system-body) {
+    html {
+      font: -apple-system-body;
+      --type-adjust: 0.9412;
+    }
   }
 }
 
 body {
-  @apply bg-canvas text-ink;
+  @apply bg-canvas text-body text-ink antialiased;
 }
 
-@utility safe-area {
-  padding-top: calc(3rem + env(safe-area-inset-top, 0px));
-  padding-right: calc(1.25rem + env(safe-area-inset-right, 0px));
-  padding-bottom: calc(2rem + env(safe-area-inset-bottom, 0px));
-  padding-left: calc(1.25rem + env(safe-area-inset-left, 0px));
+@layer base {
+  :lang(ar) {
+    @apply font-arabic;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--app-accent);
+    outline-offset: 2px;
+    border-radius: 0.375rem;
+  }
+
+  /* Headings receive programmatic focus on navigation; they are not controls. */
+  h1[tabindex="-1"]:focus {
+    outline: none;
+  }
+
+  a,
+  button,
+  input {
+    touch-action: manipulation;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0s !important;
+    animation-duration: 0s !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (display-mode: standalone) {
+  body {
+    min-height: 100dvh;
+  }
+}
+
+@utility px-page {
+  padding-inline-start: calc(1rem + env(safe-area-inset-left, 0px));
+  padding-inline-end: calc(1rem + env(safe-area-inset-right, 0px));
+}
+
+@utility pt-safe {
+  padding-block-start: env(safe-area-inset-top, 0px);
+}
+
+@utility pb-safe {
+  padding-block-end: max(0.25rem, env(safe-area-inset-bottom, 0px));
+}
+
+@layer components {
+  .search-field {
+    appearance: none;
+  }
+
+  .search-field::-webkit-search-cancel-button,
+  .search-field::-webkit-search-decoration {
+    appearance: none;
+  }
+
+  .switch {
+    appearance: none;
+    position: relative;
+    flex: none;
+    inline-size: 3.25rem;
+    block-size: 2rem;
+    border-radius: 9999px;
+    background: var(--app-control-off);
+    cursor: pointer;
+    transition: background-color 150ms ease;
+  }
+
+  .switch::before {
+    content: "";
+    position: absolute;
+    inset-block-start: 0.1875rem;
+    inset-inline-start: 0.1875rem;
+    inline-size: 1.625rem;
+    block-size: 1.625rem;
+    border-radius: 9999px;
+    background: #ffffff;
+    box-shadow: 0 1px 2px rgb(0 0 0 / 0.25);
+    transition: translate 150ms ease;
+  }
+
+  .switch:checked {
+    background: var(--app-accent);
+  }
+
+  .switch:checked::before {
+    translate: 1.25rem 0;
+  }
+
+  .switch:focus-visible {
+    border-radius: 9999px;
+  }
 }

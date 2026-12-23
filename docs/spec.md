@@ -63,9 +63,9 @@ Target: **~40–60 reminders**, each with a verified source.
 - **Category view:** list of reminders in order of the moment (before → during → after).
 - **Reminder view:** Arabic (large, right-to-left, proper Arabic font), transliteration, translation, etiquette steps, source.
 - **Display toggles:** show/hide transliteration or translation (persisted).
-- **Search:** across titles, translation, and transliteration.
+- **Search:** locally across titles, categories, translation, transliteration, and Arabic. Search ignores diacritics without changing the displayed text.
 - **Favorites:** star reminders, quick-access "Favorites" tab (stored locally on device).
-- **Dark mode:** follows system setting.
+- **Appearance:** follows the system setting by default, with persistent Light and Dark overrides.
 - **Offline:** fully usable with no connection.
 - **iPhone polish:** home-screen icon, splash, safe-area handling, no browser chrome.
 

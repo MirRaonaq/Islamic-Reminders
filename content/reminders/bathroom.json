@@ -1,0 +1,47 @@
+[
+  {
+    "id": "bathroom-enter",
+    "categoryId": "bathroom",
+    "title": "Before entering the bathroom",
+    "phase": "before",
+    "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+    "transliteration": "Allāhumma innī a'ūdhu bika mina al-khubuthi wa al-khabā'ith.",
+    "translation": "O Allah, I seek Your protection from male and female devils.",
+    "etiquette": [
+      "Say before entering the place of relief.",
+      "Avoid using the right hand for cleaning when able."
+    ],
+    "sources": [
+      {
+        "collection": "Sahih al-Bukhari",
+        "reference": "142",
+        "url": "https://sunnah.com/bukhari:142"
+      },
+      {
+        "collection": "Sahih al-Bukhari",
+        "reference": "153",
+        "url": "https://sunnah.com/bukhari:153"
+      }
+    ],
+    "order": 1
+  },
+  {
+    "id": "bathroom-exit",
+    "categoryId": "bathroom",
+    "title": "On leaving the bathroom",
+    "phase": "after",
+    "arabic": "غُفْرَانَكَ",
+    "transliteration": "Ghufrānaka.",
+    "translation": "I seek Your forgiveness.",
+    "etiquette": ["Say after coming out."],
+    "sources": [
+      {
+        "collection": "Sunan Abi Dawud",
+        "reference": "30",
+        "url": "https://sunnah.com/abudawud:30",
+        "grade": "Sahih—al-Albani"
+      }
+    ],
+    "order": 2
+  }
+]

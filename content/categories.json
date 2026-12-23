@@ -1,0 +1,74 @@
+[
+  {
+    "id": "waking-up",
+    "title": "Waking Up",
+    "icon": "sunrise",
+    "order": 1
+  },
+  {
+    "id": "bathroom",
+    "title": "Bathroom",
+    "icon": "bath",
+    "order": 2
+  },
+  {
+    "id": "wudu",
+    "title": "Wudu",
+    "icon": "droplet",
+    "order": 3
+  },
+  {
+    "id": "getting-dressed",
+    "title": "Getting Dressed",
+    "icon": "shirt",
+    "order": 4
+  },
+  {
+    "id": "leaving-home",
+    "title": "Leaving Home",
+    "icon": "door-open",
+    "order": 5
+  },
+  {
+    "id": "entering-home",
+    "title": "Entering Home",
+    "icon": "home",
+    "order": 6
+  },
+  {
+    "id": "masjid",
+    "title": "Masjid",
+    "icon": "landmark",
+    "order": 7
+  },
+  {
+    "id": "eating-drinking",
+    "title": "Eating & Drinking",
+    "icon": "utensils",
+    "order": 8
+  },
+  {
+    "id": "sleeping",
+    "title": "Sleeping",
+    "icon": "moon",
+    "order": 9
+  },
+  {
+    "id": "traveling",
+    "title": "Traveling",
+    "icon": "plane",
+    "order": 10
+  },
+  {
+    "id": "sneezing",
+    "title": "Sneezing",
+    "icon": "wind",
+    "order": 11
+  },
+  {
+    "id": "distress",
+    "title": "Distress",
+    "icon": "heart",
+    "order": 12
+  }
+]

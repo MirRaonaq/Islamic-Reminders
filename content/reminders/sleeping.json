@@ -1,0 +1,109 @@
+[
+  {
+    "id": "sleeping-bedtime",
+    "categoryId": "sleeping",
+    "title": "On going to bed",
+    "phase": "before",
+    "arabic": "بِاسْمِكَ أَمُوتُ وَأَحْيَا",
+    "transliteration": "Bismika amūtu wa ahyā.",
+    "translation": "In Your name I die and live.",
+    "etiquette": [
+      "Say when settling to sleep.",
+      "Wudu and lying on the right side are separately reported in Sahih al-Bukhari 6311."
+    ],
+    "sources": [
+      {
+        "collection": "Sahih al-Bukhari",
+        "reference": "6312",
+        "url": "https://sunnah.com/bukhari:6312"
+      },
+      {
+        "collection": "Sahih al-Bukhari",
+        "reference": "6311",
+        "url": "https://sunnah.com/bukhari:6311"
+      }
+    ],
+    "order": 1
+  },
+  {
+    "id": "sleeping-dust-bed",
+    "categoryId": "sleeping",
+    "title": "Dust the bed and supplicate",
+    "phase": "before",
+    "arabic": "بِاسْمِكَ رَبِّ وَضَعْتُ جَنْبِي، وَبِكَ أَرْفَعُهُ، إِنْ أَمْسَكْتَ نَفْسِي فَارْحَمْهَا، وَإِنْ أَرْسَلْتَهَا فَاحْفَظْهَا بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ",
+    "transliteration": "Bismika rabbī wada'tu janbī, wa bika arfa'uh, in amsakta nafsī farhamhā, wa in arsaltahā fahfaz-hā bimā tahfazu bihi 'ibādaka as-sālihīn.",
+    "translation": "In Your name, my Lord, I lie down, and through You I rise. If You take my soul, have mercy on it; if You return it, protect it as You protect Your righteous servants.",
+    "etiquette": ["Dust or shake out the bed before lying down."],
+    "sources": [
+      {
+        "collection": "Sahih al-Bukhari",
+        "reference": "6320",
+        "url": "https://sunnah.com/bukhari:6320"
+      }
+    ],
+    "order": 2
+  },
+  {
+    "id": "sleeping-tasbih",
+    "categoryId": "sleeping",
+    "title": "Bedtime remembrance: 33/33/34",
+    "phase": "before",
+    "arabic": "سُبْحَانَ اللَّهِ؛ الْحَمْدُ لِلَّهِ؛ اللَّهُ أَكْبَرُ",
+    "transliteration": "Subhān Allāh; al-hamdu lillāh; Allāhu akbar.",
+    "translation": "Glory be to Allah; praise belongs to Allah; Allah is greatest.",
+    "etiquette": [
+      "At bedtime, say the first 33, the second 33, and the third 34 times."
+    ],
+    "sources": [
+      {
+        "collection": "Sahih al-Bukhari",
+        "reference": "5361",
+        "url": "https://sunnah.com/bukhari:5361"
+      }
+    ],
+    "order": 3
+  },
+  {
+    "id": "sleeping-quran",
+    "categoryId": "sleeping",
+    "title": "Bedtime Qur’an",
+    "phase": "before",
+    "etiquette": [
+      "Recite Āyat al-Kursī when going to bed.",
+      "For the three final surahs, cup the hands, recite and blow lightly into them, then wipe over the body as far as possible, beginning with the head, face and front."
+    ],
+    "repeat": 3,
+    "sources": [
+      {
+        "collection": "Sahih al-Bukhari",
+        "reference": "2311",
+        "url": "https://sunnah.com/bukhari:2311"
+      },
+      {
+        "collection": "Sahih al-Bukhari",
+        "reference": "5017",
+        "url": "https://sunnah.com/bukhari:5017"
+      }
+    ],
+    "notes": "Āyat al-Kursī is Qur’an 2:255; the three final surahs are al-Ikhlās (112), al-Falaq (113) and an-Nās (114). The hand-recitation-and-wiping procedure is performed three times in Sahih al-Bukhari 5017. The full verses are not yet included; they need a reviewed Qur’an text, transliteration and translation.",
+    "order": 4
+  },
+  {
+    "id": "sleeping-bad-dream",
+    "categoryId": "sleeping",
+    "title": "After a disturbing dream",
+    "phase": "after",
+    "etiquette": [
+      "Blow or spit lightly to the left three times, and seek refuge with Allah from its evil."
+    ],
+    "sources": [
+      {
+        "collection": "Sahih Muslim",
+        "reference": "2261a",
+        "url": "https://sunnah.com/muslim:2261a"
+      }
+    ],
+    "notes": "No fixed wording is supplied by the linked report; ask Allah to protect you from its evil.",
+    "order": 5
+  }
+]
