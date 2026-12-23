@@ -1,0 +1,120 @@
+{"id":"q001","split":"dev","query":"I'm at the restroom door and haven't stepped in yet. What's the dua?","expected_ids":["bathroom-enter"],"should_refuse":false}
+{"id":"q002","split":"dev","query":"I just came out of the toilet. What do I say now?","expected_ids":["bathroom-exit"],"should_refuse":false}
+{"id":"q003","split":"dev","query":"Can you show me the duas for both sides of a bathroom visit? I keep mixing up which comes first.","expected_ids":["bathroom-enter","bathroom-exit"],"should_refuse":false}
+{"id":"q004","split":"dev","query":"Which hand should I avoid using to clean myself after using the toilet, if I have a choice?","expected_ids":["bathroom-enter"],"should_refuse":false}
+{"id":"q005","split":"dev","query":"whats the dua b4 i go into the washroom","expected_ids":["bathroom-enter"],"should_refuse":false}
+{"id":"q006","split":"dev","query":"Where's the short forgiveness dua for when you step out of the bathroom?","expected_ids":["bathroom-exit"],"should_refuse":false}
+{"id":"q007","split":"dev","query":"Is there a separate dua to say while actually using the toilet, not on the way in or out?","expected_ids":[],"should_refuse":true}
+{"id":"q008","split":"dev","query":"Which foot is recommended for stepping out of the bathroom? I'm looking for the foot, not the words to say.","expected_ids":[],"should_refuse":true}
+{"id":"q009","split":"dev","query":"I'm about to make wudu. Is there anything to say at the start?","expected_ids":["wudu-before"],"should_refuse":false}
+{"id":"q010","split":"dev","query":"I finished washing my feet and turned off the tap. What's the dua for after wudu?","expected_ids":["wudu-after"],"should_refuse":false}
+{"id":"q011","split":"dev","query":"I'm making a note for the sink: what to say before ablution and what to say once it's complete?","expected_ids":["wudu-before","wudu-after"],"should_refuse":false}
+{"id":"q012","split":"dev","query":"Can you pull up the testimony to say once I've done my wudhu?","expected_ids":["wudu-after"],"should_refuse":false}
+{"id":"q013","split":"dev","query":"Does the reminder about starting wudu also mention making an intention?","expected_ids":["wudu-before"],"should_refuse":false}
+{"id":"q014","split":"dev","query":"Is there a separate dua just for rinsing my mouth during wudu?","expected_ids":[],"should_refuse":true}
+{"id":"q015","split":"dev","query":"Where's the step-by-step washing order for wudu? I remember the words but get the body parts mixed up.","expected_ids":[],"should_refuse":true}
+{"id":"q016","split":"dev","query":"I'm changing into the uniform I wear every day. What do I say as I put it on?","expected_ids":["getting-dressed-garment"],"should_refuse":false}
+{"id":"q017","split":"dev","query":"I'm wearing my new coat for the first time this morning. Is there a dua for a new piece of clothing?","expected_ids":["getting-dressed-new-garment"],"should_refuse":false}
+{"id":"q018","split":"dev","query":"Which sleeve should I start with when I pull on my shirt?","expected_ids":["getting-dressed-garment"],"should_refuse":false}
+{"id":"q019","split":"dev","query":"Can I see the ordinary getting-dressed dua and the one for new clothes side by side?","expected_ids":["getting-dressed-garment","getting-dressed-new-garment"],"should_refuse":false}
+{"id":"q020","split":"dev","query":"I'm looking for the new-clothes dua that mentions naming the item. I just bought a jacket.","expected_ids":["getting-dressed-new-garment"],"should_refuse":false}
+{"id":"q021","split":"dev","query":"What do I say when I take off my clothes to change? I mean undressing, not putting the next outfit on.","expected_ids":[],"should_refuse":true}
+{"id":"q022","split":"dev","query":"Is there a specific dua to say when I give away a bag of clothes I no longer wear?","expected_ids":[],"should_refuse":true}
+{"id":"q023","split":"dev","query":"Alarm just went off and I'm still under the covers. What's the dua for waking up?","expected_ids":["waking-up-praise"],"should_refuse":false}
+{"id":"q024","split":"dev","query":"I woke up on my own before sunrise. What can I say as soon as I open my eyes?","expected_ids":["waking-up-praise"],"should_refuse":false}
+{"id":"q025","split":"dev","query":"When getting up in the night, which verses does the waking reminder mention reading after wiping sleep from your face?","expected_ids":["waking-up-praise"],"should_refuse":false}
+{"id":"q026","split":"dev","query":"I got up in the middle of the night to pray. Where's the waking-up reminder that mentions wiping your face?","expected_ids":["waking-up-praise"],"should_refuse":false}
+{"id":"q027","split":"dev","query":"Is there a separate dua for waking someone else up for prayer, rather than one to say when I wake myself?","expected_ids":[],"should_refuse":true}
+{"id":"q028","split":"dev","query":"Keys in hand and running out to work. Remind me what to say as I leave home?","expected_ids":["leaving-home-entrust"],"should_refuse":false}
+{"id":"q029","split":"dev","query":"I'm stepping out of my apartment just to grab groceries. Where's the leaving-home dua about relying on Allah?","expected_ids":["leaving-home-entrust"],"should_refuse":false}
+{"id":"q030","split":"dev","query":"Finally back from work. What should I remember to do as I walk into the house?","expected_ids":["entering-home-remember"],"should_refuse":false}
+{"id":"q031","split":"dev","query":"My family is already in the living room when I get home. Is there a reminder about greeting them as I come in?","expected_ids":["entering-home-remember"],"should_refuse":false}
+{"id":"q032","split":"dev","query":"I remember a reminder that connects remembering Allah when you get home and when you eat there. Can you find that one?","expected_ids":["entering-home-remember"],"should_refuse":false}
+{"id":"q033","split":"dev","query":"For a normal day out, what should I say when I leave the house, and what should I remember when I come back in?","expected_ids":["leaving-home-entrust","entering-home-remember"],"should_refuse":false}
+{"id":"q034","split":"dev","query":"Out the front door for the school run in a sec, what's the dua again?","expected_ids":["leaving-home-entrust"],"should_refuse":false}
+{"id":"q035","split":"dev","query":"Can you give me a verified full text of the longer fixed formula for entering the house, not just general remembrance or a greeting?","expected_ids":[],"should_refuse":true}
+{"id":"q036","split":"dev","query":"I came out of the restroom and will start wudu at the sinks outside. Can you remind me what to say at those two points?","expected_ids":["bathroom-exit","wudu-before"],"should_refuse":false}
+{"id":"q037","split":"dev","query":"Two quick reminders before work: what do I say as I put on my usual shirt, and what do I say when I go out the front door?","expected_ids":["getting-dressed-garment","leaving-home-entrust"],"should_refuse":false}
+{"id":"q038","split":"dev","query":"My morning checklist is just for when I wake up and when I get dressed in my regular clothes. Which duas go on it?","expected_ids":["waking-up-praise","getting-dressed-garment"],"should_refuse":false}
+{"id":"q039","split":"dev","query":"I just woke up for prayer. Can you show me the waking-up dua and the one I say once I've finished wudu?","expected_ids":["waking-up-praise","wudu-after"],"should_refuse":false}
+{"id":"q040","split":"dev","query":"I've just walked in after work and I'm heading straight to the sink for wudu. What should I remember as I enter, and what do I say at the start of wudu?","expected_ids":["entering-home-remember","wudu-before"],"should_refuse":false}
+{"id":"q041","split":"test","query":"I'm about to step into the masjid for Friday prayer. What's the dua at the door?","expected_ids":["masjid-enter"],"should_refuse":false}
+{"id":"q042","split":"test","query":"Prayer's over and I'm heading out of the mosque. What do I say as I leave?","expected_ids":["masjid-exit"],"should_refuse":false}
+{"id":"q043","split":"test","query":"Which dua goes with entering the mosque and which goes with leaving it? I always swap them.","expected_ids":["masjid-enter","masjid-exit"],"should_refuse":false}
+{"id":"q044","split":"test","query":"There's a dua asking for light that I associate with Fajr. Can you find it?","expected_ids":["masjid-light"],"should_refuse":false}
+{"id":"q045","split":"test","query":"After reading about night prayer, I'm looking for the supplication for light. Which one is that?","expected_ids":["masjid-light"],"should_refuse":false}
+{"id":"q046","split":"test","query":"Can you show me a report that explicitly instructs saying the dua for light while walking to the mosque? I'm checking that exact timing.","expected_ids":[],"should_refuse":true}
+{"id":"q047","split":"test","query":"How many units are in the mosque greeting prayer before sitting down? I'm not asking about the doorway dua.","expected_ids":[],"should_refuse":true}
+{"id":"q048","split":"test","query":"We're buckled in and about to start a long drive. What dua is there for setting off on a journey?","expected_ids":["traveling-setting-out"],"should_refuse":false}
+{"id":"q049","split":"test","query":"I'm on the way back from a week away. What's the extra part of the travel dua for the return?","expected_ids":["traveling-return"],"should_refuse":false}
+{"id":"q050","split":"test","query":"I'm saving the travel duas for a weekend road trip. Can you show me the one for setting off and the reminder for the way back?","expected_ids":["traveling-setting-out","traveling-return"],"should_refuse":false}
+{"id":"q051","split":"test","query":"Just boarded for a trip and would like the usual dua for starting a journey, not anything flight-specific. Which one is it?","expected_ids":["traveling-setting-out"],"should_refuse":false}
+{"id":"q052","split":"test","query":"Which travel prayer includes asking for care for the family I'm leaving behind?","expected_ids":["traveling-setting-out"],"should_refuse":false}
+{"id":"q053","split":"test","query":"I remember there's an extra line about repentance when coming back from a trip. Where do I find it?","expected_ids":["traveling-return"],"should_refuse":false}
+{"id":"q054","split":"test","query":"Is there an arrival dua specifically for checking into a hotel on a trip, not the one for setting out or returning?","expected_ids":[],"should_refuse":true}
+{"id":"q055","split":"test","query":"I'm setting out on a road trip and plan to pray at a mosque along the way. What do I say when I set off, and what do I say when I enter that mosque?","expected_ids":["traveling-setting-out","masjid-enter"],"should_refuse":false}
+{"id":"q056","split":"test","query":"Can you pull up the dua for light associated with Fajr and also the separate one for going through the mosque door?","expected_ids":["masjid-light","masjid-enter"],"should_refuse":false}
+{"id":"q057","split":"test","query":"Lunch just landed on the table. What do I say before the first bite?","expected_ids":["eating-drinking-before"],"should_refuse":false}
+{"id":"q058","split":"test","query":"Does the meal etiquette say which hand to eat with if I'm able to use either?","expected_ids":["eating-drinking-before"],"should_refuse":false}
+{"id":"q059","split":"test","query":"We're all eating from one big platter. What's the etiquette on which part I take from?","expected_ids":["eating-drinking-before"],"should_refuse":false}
+{"id":"q060","split":"test","query":"halfway thru dinner and forgot to say bismillah at the start. what do i say now?","expected_ids":["eating-drinking-forgot"],"should_refuse":false}
+{"id":"q061","split":"test","query":"We've just finished iftar. What's the general dua for after eating, as opposed to a dua for breaking the fast?","expected_ids":["eating-drinking-after"],"should_refuse":false}
+{"id":"q062","split":"test","query":"My neighbors had me over for dinner. Is there a dua I can say for them as their guest?","expected_ids":["eating-drinking-guest"],"should_refuse":false}
+{"id":"q063","split":"test","query":"Dinner at my aunt's is over. Can I get the dua after eating and the separate one for the person who fed us?","expected_ids":["eating-drinking-after","eating-drinking-guest"],"should_refuse":false}
+{"id":"q064","split":"test","query":"Can you remind me what to say before lunch and what to say when I've finished eating?","expected_ids":["eating-drinking-before","eating-drinking-after"],"should_refuse":false}
+{"id":"q065","split":"test","query":"Do the drinking manners mention breathing into the cup?","expected_ids":["eating-drinking-before"],"should_refuse":false}
+{"id":"q066","split":"test","query":"Where's the note about sitting versus standing to drink? I remember it mentioned both.","expected_ids":["eating-drinking-before"],"should_refuse":false}
+{"id":"q067","split":"test","query":"I found a reminder about what to say before a meal that also tells you how to eat from a shared dish. Can you pull it back up?","expected_ids":["eating-drinking-before"],"should_refuse":false}
+{"id":"q068","split":"test","query":"I remembered I'd skipped the opening halfway through breakfast. What's the dua for that moment, and what's the one to say after breakfast?","expected_ids":["eating-drinking-forgot","eating-drinking-after"],"should_refuse":false}
+{"id":"q069","split":"test","query":"We hosted a meal and someone mentioned there's a prayer guests can make for the people who fed them. Which reminder is that?","expected_ids":["eating-drinking-guest"],"should_refuse":false}
+{"id":"q070","split":"test","query":"Is there a distinct dua for after the first sip of water, not just general drinking manners?","expected_ids":[],"should_refuse":true}
+{"id":"q071","split":"test","query":"I'm the one hosting tonight. Is there a specific dua the host says before the dinner guests get here?","expected_ids":[],"should_refuse":true}
+{"id":"q072","split":"test","query":"I only noticed I'd skipped the opening once the meal was over. Is there a separate catch-up dua specifically for realizing it after the last bite?","expected_ids":[],"should_refuse":true}
+{"id":"q073","split":"test","query":"Just finished my snack. What's the dua for thanking Allah for the food afterward?","expected_ids":["eating-drinking-after"],"should_refuse":false}
+{"id":"q074","split":"test","query":"I'm putting together a meal cheat sheet for my kids: what to say at the start, what to say if they remember late while eating, and what to say at the end?","expected_ids":["eating-drinking-before","eating-drinking-forgot","eating-drinking-after"],"should_refuse":false}
+{"id":"q075","split":"test","query":"Some friends had me around for lunch after helping me move. Can you find the supplication asking Allah to bless the hosts?","expected_ids":["eating-drinking-guest"],"should_refuse":false}
+{"id":"q076","split":"test","query":"At a friend's dinner, what do I say before I start eating, and what can I say for my friend who invited us?","expected_ids":["eating-drinking-before","eating-drinking-guest"],"should_refuse":false}
+{"id":"q077","split":"test","query":"Phone's down, lights are off. What's the short dua to say when I'm settling to sleep?","expected_ids":["sleeping-bedtime"],"should_refuse":false}
+{"id":"q078","split":"test","query":"I remember something about shaking out the bed before climbing in. Is there a reminder that goes with that?","expected_ids":["sleeping-dust-bed"],"should_refuse":false}
+{"id":"q079","split":"test","query":"For the three phrases before sleep, which one do I say 34 times?","expected_ids":["sleeping-tasbih"],"should_refuse":false}
+{"id":"q080","split":"test","query":"Which surahs does the bedtime Quran reminder tell me to recite? I only need their names.","expected_ids":["sleeping-quran"],"should_refuse":false}
+{"id":"q081","split":"test","query":"What's the order for cupping my hands, reciting and wiping over myself before bed?","expected_ids":["sleeping-quran"],"should_refuse":false}
+{"id":"q082","split":"test","query":"I jolted awake from a nightmare. Is there a reminder for what to do right after a bad dream?","expected_ids":["sleeping-bad-dream"],"should_refuse":false}
+{"id":"q083","split":"test","query":"Can you show me the reminder about dusting off the bed and also the separate, short dua for settling to sleep?","expected_ids":["sleeping-dust-bed","sleeping-bedtime"],"should_refuse":false}
+{"id":"q084","split":"test","query":"I'm making a note of which Quran passages to recite at bedtime and the three phrases with the 33 and 34 counts. Can you find both reminders?","expected_ids":["sleeping-quran","sleeping-tasbih"],"should_refuse":false}
+{"id":"q085","split":"test","query":"How many times do I do the whole recite-into-my-hands and wipe routine at night?","expected_ids":["sleeping-quran"],"should_refuse":false}
+{"id":"q086","split":"test","query":"Can you show the exact fixed Arabic phrase from the report for seeking refuge after a nightmare, not just what to do?","expected_ids":[],"should_refuse":true}
+{"id":"q087","split":"test","query":"Can you display the full Arabic text of the final three surahs in the bedtime routine, rather than just their names?","expected_ids":[],"should_refuse":true}
+{"id":"q088","split":"test","query":"Is there a dua specifically for an afternoon nap that's different from the general bedtime dua?","expected_ids":[],"should_refuse":true}
+{"id":"q089","split":"test","query":"Is Ayat al-Kursi part of the bedtime recitation reminder?","expected_ids":["sleeping-quran"],"should_refuse":false}
+{"id":"q090","split":"test","query":"After a bad dream, which direction and how many times do I blow lightly?","expected_ids":["sleeping-bad-dream"],"should_refuse":false}
+{"id":"q091","split":"test","query":"Whats that really short sleeping dua I'm trying to learn? The few words you say just before you drift off.","expected_ids":["sleeping-bedtime"],"should_refuse":false}
+{"id":"q092","split":"test","query":"I remember there's a dua that goes with dusting off the bed. Can you find that reminder?","expected_ids":["sleeping-dust-bed"],"should_refuse":false}
+{"id":"q093","split":"test","query":"Can you find the short sleep dua and the separate counted remembrance for bedtime? I'd like to save both.","expected_ids":["sleeping-bedtime","sleeping-tasbih"],"should_refuse":false}
+{"id":"q094","split":"test","query":"Is there a specific dua to say when you find someone sleepwalking? I'm asking about sleepwalking, not a nightmare.","expected_ids":[],"should_refuse":true}
+{"id":"q095","split":"test","query":"My son just sneezed and praised Allah. What's my part of the usual exchange?","expected_ids":["sneezing-exchange"],"should_refuse":false}
+{"id":"q096","split":"test","query":"achoo lol what do i say first if i'm the one who sneezd","expected_ids":["sneezing-exchange"],"should_refuse":false}
+{"id":"q097","split":"test","query":"I sneezed, praised Allah, and someone answered me. What do I say back?","expected_ids":["sneezing-exchange"],"should_refuse":false}
+{"id":"q098","split":"test","query":"Can you walk me through who says what after a sneeze? I know there are three parts but forget whose turn it is.","expected_ids":["sneezing-exchange"],"should_refuse":false}
+{"id":"q099","split":"test","query":"My son only remembers the first thing he says after sneezing. What comes next from the person who heard him, and what does he say back?","expected_ids":["sneezing-exchange"],"should_refuse":false}
+{"id":"q100","split":"test","query":"A coworker next to me sneezed and praised Allah. What's the usual response from the person who hears it?","expected_ids":["sneezing-exchange"],"should_refuse":false}
+{"id":"q101","split":"test","query":"What's the exact Arabic reply with the feminine ending when the person who sneezed and praised Allah is a woman?","expected_ids":[],"should_refuse":true}
+{"id":"q102","split":"test","query":"If I'm responding to two people who sneezed and praised Allah, can you give me the exact Arabic form for addressing both together?","expected_ids":[],"should_refuse":true}
+{"id":"q103","split":"test","query":"In the sneeze exchange, do I wait for the other person to praise Allah before I reply?","expected_ids":["sneezing-exchange"],"should_refuse":false}
+{"id":"q104","split":"test","query":"A friend is teaching me the sneeze exchange. Which lines are mine if I sneeze, and which line is theirs?","expected_ids":["sneezing-exchange"],"should_refuse":false}
+{"id":"q105","split":"test","query":"I just received bad news. Is there a prescribed dua specifically for the moment you hear bad news, rather than one for how upset you feel?","expected_ids":[],"should_refuse":true}
+{"id":"q106","split":"test","query":"Some bad news left me reeling. I'm looking for the general dua for a moment of distress, not one tied to the news itself.","expected_ids":["distress-time"],"should_refuse":false}
+{"id":"q107","split":"test","query":"Is there a dua specifically for starting a written exam when they tell you to turn the paper over?","expected_ids":[],"should_refuse":true}
+{"id":"q108","split":"test","query":"Revision is going fine but I can't stop worrying about my finals. Can you find the general dua for seeking refuge from worry?","expected_ids":["distress-worry-grief"],"should_refuse":false}
+{"id":"q109","split":"test","query":"interview in 5 mins—is there a dua specifically for walking into the interview room?","expected_ids":[],"should_refuse":true}
+{"id":"q110","split":"test","query":"Can't stop worrying about tomorrow's job interview. I'm after a general dua for worry, not anything specifically for interviews.","expected_ids":["distress-worry-grief"],"should_refuse":false}
+{"id":"q111","split":"test","query":"Can you show me an authenticated instruction that prescribes the worry-and-grief dua specifically for every morning and evening?","expected_ids":[],"should_refuse":true}
+{"id":"q112","split":"test","query":"Grief has been weighing on me for weeks. Is there a dua that specifically asks for refuge from grief?","expected_ids":["distress-worry-grief"],"should_refuse":false}
+{"id":"q113","split":"test","query":"My debts have been piling up. Is there a dua asking for refuge from feeling burdened by debt?","expected_ids":["distress-worry-grief"],"should_refuse":false}
+{"id":"q114","split":"test","query":"Everything hit at once and I'm in real distress right now. Can you pull up the remembrance for a moment of distress?","expected_ids":["distress-time"],"should_refuse":false}
+{"id":"q115","split":"test","query":"I'm trying to remember which dua asks for protection from worry and from feeling unable to do things.","expected_ids":["distress-worry-grief"],"should_refuse":false}
+{"id":"q116","split":"test","query":"Can I see the dua for times of distress and the separate one that asks for refuge from worry and grief?","expected_ids":["distress-time","distress-worry-grief"],"should_refuse":false}
+{"id":"q117","split":"test","query":"I've been stewing over things I can't change. Where's the dua asking for protection from persistent worry?","expected_ids":["distress-worry-grief"],"should_refuse":false}
+{"id":"q118","split":"test","query":"I'm at the hospital waiting for news about a friend and feel overwhelmed. Can you find the general remembrance for when distress hits?","expected_ids":["distress-time"],"should_refuse":false}
+{"id":"q119","split":"test","query":"What's that dua for distress that mentions the Throne? I remember that part but can't find the reminder.","expected_ids":["distress-time"],"should_refuse":false}
+{"id":"q120","split":"test","query":"I remember a note about whether the morning-and-evening report for the worry dua was considered sound. Which reminder has that note?","expected_ids":["distress-worry-grief"],"should_refuse":false}
